@@ -5673,4 +5673,1637 @@ const recipes = [
   ],
   "dinner": false
 }
+,
+{
+  "id": 159,
+  "name": "Turkish red lentil soup",
+  "cost": 0.78,
+  "time": 30,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "red lentils": "75 g",
+    "carrot": "1",
+    "onion": "1/2",
+    "ground cumin": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Soften chopped onion and carrot in oil.",
+    "Add rinsed lentils, cumin and 400 ml water; simmer until lentils are soft.",
+    "Mash with a fork and season."
+  ],
+  "dinner": true
+},
+{
+  "id": 160,
+  "name": "Indian potato and pea curry",
+  "cost": 0.85,
+  "time": 25,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "potatoes": "250 g",
+    "frozen peas": "80 g",
+    "curry powder": "1 tsp",
+    "tinned tomatoes": "150 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Dice potatoes and simmer in water until nearly tender.",
+    "Drain, add tomatoes and curry powder and simmer 8 minutes.",
+    "Add peas and cook until piping hot and potatoes are soft."
+  ],
+  "dinner": true
+},
+{
+  "id": 161,
+  "name": "Mexican smoky bean rice",
+  "cost": 0.89,
+  "time": 20,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "rice": "75 g",
+    "black beans": "120 g",
+    "tinned tomatoes": "100 g",
+    "smoked paprika": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice as directed.",
+    "Simmer drained beans, tomatoes and paprika for 8 minutes.",
+    "Fold in rice and heat through."
+  ],
+  "dinner": true
+},
+{
+  "id": 162,
+  "name": "Italian garlic and chilli spaghetti",
+  "cost": 0.65,
+  "time": 15,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "pasta": "100 g",
+    "garlic": "2 cloves",
+    "chilli flakes": "1 pinch",
+    "parsley": "1 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook egg-free spaghetti as directed.",
+    "Gently fry sliced garlic and chilli in oil without browning.",
+    "Toss with drained pasta, parsley and a little cooking water."
+  ],
+  "dinner": true
+},
+{
+  "id": 163,
+  "name": "Greek lemon potato and chickpea bowl",
+  "cost": 1.15,
+  "time": 35,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "oven"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "potatoes": "250 g",
+    "chickpeas": "120 g",
+    "lemon": "1/2",
+    "dried oregano": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 210°C (190°C fan).",
+    "Cut potatoes into small wedges and toss with oil, oregano and lemon juice.",
+    "Roast 25–30 minutes, adding drained chickpeas for the final 10 minutes."
+  ],
+  "dinner": true
+},
+{
+  "id": 164,
+  "name": "Japanese-style teriyaki chicken rice",
+  "cost": 2.25,
+  "time": 25,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "rice": "75 g",
+    "soy sauce": "1 tbsp",
+    "brown sugar": "1 tsp",
+    "fresh ginger": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice as directed.",
+    "Mix soy, sugar and grated ginger with a splash of water.",
+    "Fry diced chicken until cooked through to 75°C, add sauce and bubble until glossy; serve over rice."
+  ],
+  "dinner": true
+},
+{
+  "id": 165,
+  "name": "Korean-style spicy beef bowl",
+  "cost": 2.65,
+  "time": 20,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "beef mince": "150 g",
+    "rice": "75 g",
+    "gochujang": "1 tsp",
+    "carrot": "1",
+    "soy sauce": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice as directed.",
+    "Fry mince, breaking it up, until cooked through and piping hot.",
+    "Add grated carrot, gochujang and soy; stir for 3 minutes and serve over rice."
+  ],
+  "dinner": true
+},
+{
+  "id": 166,
+  "name": "Thai-style coconut tofu curry",
+  "cost": 1.95,
+  "time": 25,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "tofu": "150 g",
+    "coconut milk": "150 ml",
+    "vegan red curry paste": "1 tbsp",
+    "rice": "75 g",
+    "pepper": "1"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice as directed.",
+    "Fry cubed tofu and sliced pepper in oil.",
+    "Add curry paste and coconut milk; simmer 10 minutes until hot and serve with rice."
+  ],
+  "dinner": true
+},
+{
+  "id": 167,
+  "name": "Spanish paprika egg and potato skillet",
+  "cost": 0.95,
+  "time": 25,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "eggs": "2",
+    "potatoes": "200 g",
+    "onion": "1/2",
+    "smoked paprika": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Dice potatoes and boil until tender; drain.",
+    "Fry sliced onion and potatoes with paprika.",
+    "Make two wells, crack in eggs, cover and cook until whites and yolks are set."
+  ],
+  "dinner": true
+},
+{
+  "id": 168,
+  "name": "Lebanese-style lentil and onion rice",
+  "cost": 0.79,
+  "time": 35,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "rice": "60 g",
+    "green lentils": "60 g dry",
+    "onion": "1",
+    "ground cumin": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook lentils according to packet until tender.",
+    "Cook rice separately according to packet.",
+    "Slowly fry sliced onion until golden, then mix rice, lentils and cumin and top with onion."
+  ],
+  "dinner": true
+},
+{
+  "id": 169,
+  "name": "Jamaican-style jerk chicken wraps",
+  "cost": 2.15,
+  "time": 20,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "wraps": "2",
+    "jerk seasoning": "1 tsp",
+    "cabbage": "80 g",
+    "yoghurt": "2 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Slice chicken on a separate board and wash hands and utensils.",
+    "Fry with jerk seasoning until the centre reaches 75°C.",
+    "Shred cabbage, mix with yoghurt and fill wraps with cooked chicken and slaw."
+  ],
+  "dinner": true
+},
+{
+  "id": 170,
+  "name": "Portuguese-style sardine rice",
+  "cost": 1.35,
+  "time": 20,
+  "category": "Fish & seafood",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "sardines": "1 tin",
+    "rice": "75 g",
+    "tinned tomatoes": "150 g",
+    "smoked paprika": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice according to packet.",
+    "Simmer tomatoes and paprika for 8 minutes.",
+    "Fold in drained sardines and heat through; serve over rice."
+  ],
+  "dinner": true
+},
+{
+  "id": 171,
+  "name": "Chinese-style ginger egg noodles",
+  "cost": 0.95,
+  "time": 15,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "noodles": "75 g",
+    "eggs": "2",
+    "carrot": "1",
+    "fresh ginger": "1 tsp",
+    "soy sauce": "1 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook noodles as directed.",
+    "Stir-fry grated ginger and carrot in oil.",
+    "Add beaten eggs and cook until set, then toss with noodles and soy."
+  ],
+  "dinner": true
+},
+{
+  "id": 172,
+  "name": "Vietnamese-style lime chicken noodle bowl",
+  "cost": 2.35,
+  "time": 25,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "rice noodles": "75 g",
+    "lime": "1",
+    "carrot": "1",
+    "soy sauce": "1 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice noodles as directed.",
+    "Fry sliced chicken until cooked through to 75°C.",
+    "Toss noodles with grated carrot, lime juice, soy and hot chicken."
+  ],
+  "dinner": true
+},
+{
+  "id": 173,
+  "name": "French-style mustard white beans",
+  "cost": 1.05,
+  "time": 15,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "butter beans": "200 g",
+    "Dijon mustard": "1 tsp",
+    "onion": "1/2",
+    "bread": "2 slices"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Soften chopped onion in oil.",
+    "Add drained beans, mustard and a splash of water; simmer 8 minutes.",
+    "Serve with bread suitable for vegans."
+  ],
+  "dinner": true
+},
+{
+  "id": 174,
+  "name": "Chicken fajita potato traybake",
+  "cost": 2.2,
+  "time": 40,
+  "category": "Meat & chicken",
+  "equip": [
+    "oven"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "potatoes": "250 g",
+    "pepper": "1",
+    "fajita seasoning": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 210°C (190°C fan).",
+    "Toss small potato chunks in oil and roast 15 minutes.",
+    "Add sliced pepper and chicken with seasoning; roast until potatoes are tender and chicken reaches 75°C."
+  ],
+  "dinner": true
+},
+{
+  "id": 175,
+  "name": "Turkey mince tomato pasta",
+  "cost": 2.1,
+  "time": 25,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "turkey mince": "150 g",
+    "pasta": "100 g",
+    "tinned tomatoes": "200 g",
+    "garlic": "1 clove"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook pasta as directed.",
+    "Fry turkey mince and garlic until mince is cooked through to 75°C.",
+    "Add tomatoes, simmer 10 minutes and toss with drained pasta."
+  ],
+  "dinner": true
+},
+{
+  "id": 176,
+  "name": "Tuna and egg protein salad",
+  "cost": 1.85,
+  "time": 15,
+  "category": "Lunch",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "tuna": "100 g",
+    "eggs": "2",
+    "cucumber": "1/4",
+    "lemon": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Boil eggs 10 minutes, cool and peel.",
+    "Drain tuna and chop cucumber.",
+    "Combine with quartered eggs and lemon juice."
+  ],
+  "dinner": false
+},
+{
+  "id": 177,
+  "name": "Cottage cheese scrambled eggs",
+  "cost": 1.05,
+  "time": 10,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "eggs": "2",
+    "cottage cheese": "80 g",
+    "bread": "2 slices"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Beat eggs with cottage cheese.",
+    "Cook gently in an oiled pan, stirring until fully set.",
+    "Serve on toast."
+  ],
+  "dinner": true
+},
+{
+  "id": 178,
+  "name": "Chicken and lentil tomato stew",
+  "cost": 2.15,
+  "time": 35,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "red lentils": "60 g",
+    "tinned tomatoes": "200 g",
+    "onion": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Soften chopped onion in oil and add diced chicken.",
+    "Add rinsed lentils, tomatoes and 250 ml water.",
+    "Simmer until lentils are soft and chicken reaches 75°C, adding water as needed."
+  ],
+  "dinner": true
+},
+{
+  "id": 179,
+  "name": "Salmon and edamame rice bowl",
+  "cost": 2.95,
+  "time": 25,
+  "category": "Fish & seafood",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "salmon": "120 g",
+    "rice": "75 g",
+    "edamame": "80 g",
+    "soy sauce": "1 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice and edamame according to packets.",
+    "Pan-fry salmon until opaque and flakes throughout.",
+    "Serve over rice with edamame and soy."
+  ],
+  "dinner": true
+},
+{
+  "id": 180,
+  "name": "Tofu and black bean scramble",
+  "cost": 1.65,
+  "time": 15,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "tofu": "150 g",
+    "black beans": "100 g",
+    "turmeric": "1/4 tsp",
+    "pepper": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Fry diced pepper in oil.",
+    "Crumble tofu into the pan with turmeric and drained beans.",
+    "Cook until piping hot throughout."
+  ],
+  "dinner": true
+},
+{
+  "id": 181,
+  "name": "Beef and lentil bolognese",
+  "cost": 2.15,
+  "time": 30,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "beef mince": "100 g",
+    "red lentils": "40 g",
+    "pasta": "75 g",
+    "tinned tomatoes": "200 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Brown mince thoroughly, breaking up lumps.",
+    "Add rinsed lentils, tomatoes and 150 ml water; simmer until lentils are tender and mince is cooked through.",
+    "Cook pasta as directed and serve with sauce."
+  ],
+  "dinner": true
+},
+{
+  "id": 182,
+  "name": "Peanut butter yoghurt oats",
+  "cost": 0.89,
+  "time": 5,
+  "category": "Breakfast",
+  "equip": [],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "oats": "50 g",
+    "yoghurt": "150 g",
+    "peanut butter": "1 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Mix oats and yoghurt.",
+    "Swirl in peanut butter.",
+    "Eat immediately or refrigerate overnight."
+  ],
+  "dinner": false
+},
+{
+  "id": 183,
+  "name": "Egg and bean breakfast skillet",
+  "cost": 0.95,
+  "time": 12,
+  "category": "Breakfast",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "eggs": "2",
+    "beans": "150 g",
+    "bread": "1 slice"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat beans in a pan until bubbling.",
+    "Crack eggs into wells, cover and cook until whites and yolks are set.",
+    "Serve with toast."
+  ],
+  "dinner": false
+},
+{
+  "id": 184,
+  "name": "Lemon chicken and quinoa bowl",
+  "cost": 2.75,
+  "time": 25,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "quinoa": "65 g",
+    "lemon": "1/2",
+    "frozen peas": "80 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Rinse and cook quinoa as directed; cook peas thoroughly.",
+    "Fry diced chicken until centre reaches 75°C.",
+    "Toss quinoa and peas with lemon juice and chicken."
+  ],
+  "dinner": true
+},
+{
+  "id": 185,
+  "name": "Mackerel and beetroot potato salad",
+  "cost": 1.95,
+  "time": 20,
+  "category": "Fish & seafood",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "mackerel": "100 g",
+    "potatoes": "200 g",
+    "cooked beetroot": "100 g",
+    "yoghurt": "2 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Boil chopped potatoes until tender and drain.",
+    "Dice beetroot and flake ready-to-eat mackerel, checking for bones.",
+    "Mix with potatoes and yoghurt."
+  ],
+  "dinner": true
+},
+{
+  "id": 186,
+  "name": "Chickpea and egg tomato stew",
+  "cost": 1.15,
+  "time": 20,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "chickpeas": "120 g",
+    "eggs": "2",
+    "tinned tomatoes": "200 g",
+    "ground cumin": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Simmer drained chickpeas, tomatoes and cumin for 8 minutes.",
+    "Make wells and crack in eggs.",
+    "Cover and cook until eggs are fully set."
+  ],
+  "dinner": true
+},
+{
+  "id": 187,
+  "name": "Pork mince lettuce rice cups",
+  "cost": 2.15,
+  "time": 20,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "pork mince": "150 g",
+    "rice": "60 g",
+    "lettuce": "4 leaves",
+    "soy sauce": "1 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice as directed.",
+    "Fry pork mince until cooked through to 75°C; stir in soy.",
+    "Wash lettuce and fill leaves with rice and mince."
+  ],
+  "dinner": true
+},
+{
+  "id": 188,
+  "name": "Chicken and spinach omelette",
+  "cost": 1.95,
+  "time": 15,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "cooked chicken": "100 g",
+    "eggs": "2",
+    "spinach": "50 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat cooked chicken and spinach in a pan until steaming hot.",
+    "Add beaten eggs and cook until set throughout.",
+    "Fold and serve immediately."
+  ],
+  "dinner": true
+},
+{
+  "id": 189,
+  "name": "Carrot and red lentil dhal",
+  "cost": 0.72,
+  "time": 25,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "red lentils": "75 g",
+    "carrot": "1",
+    "curry powder": "1 tsp",
+    "rice": "60 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice as directed.",
+    "Simmer rinsed lentils, grated carrot and curry powder in 300 ml water.",
+    "Stir until lentils are soft and serve over rice."
+  ],
+  "dinner": true
+},
+{
+  "id": 190,
+  "name": "Tomato and butter bean toast",
+  "cost": 0.89,
+  "time": 12,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "butter beans": "120 g",
+    "tinned tomatoes": "150 g",
+    "bread": "2 slices",
+    "garlic": "1 clove"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Fry crushed garlic gently in oil.",
+    "Add tomatoes and drained beans; simmer 8 minutes and mash lightly.",
+    "Serve on vegan toast."
+  ],
+  "dinner": true
+},
+{
+  "id": 191,
+  "name": "Cabbage and potato hash",
+  "cost": 0.65,
+  "time": 20,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "potatoes": "250 g",
+    "cabbage": "100 g",
+    "onion": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Boil diced potatoes until tender and drain.",
+    "Fry sliced onion and cabbage until soft.",
+    "Add potatoes and fry until golden."
+  ],
+  "dinner": true
+},
+{
+  "id": 192,
+  "name": "Banana cinnamon baked oats",
+  "cost": 0.68,
+  "time": 25,
+  "category": "Breakfast",
+  "equip": [
+    "oven"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "banana": "1",
+    "oats": "50 g",
+    "milk": "100 ml",
+    "ground cinnamon": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 190°C (170°C fan).",
+    "Mash banana and mix with oats, milk and cinnamon in an ovenproof dish.",
+    "Bake 20 minutes until set and golden."
+  ],
+  "dinner": false
+},
+{
+  "id": 193,
+  "name": "Microwave apple porridge",
+  "cost": 0.55,
+  "time": 8,
+  "category": "Breakfast",
+  "equip": [
+    "microwave"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "oats": "50 g",
+    "milk": "200 ml",
+    "apple": "1"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Mix oats and milk in a large microwave-safe bowl.",
+    "Microwave in short bursts, stirring until thick.",
+    "Grate apple into porridge and heat briefly."
+  ],
+  "dinner": false
+},
+{
+  "id": 194,
+  "name": "Carrot and hummus sandwich",
+  "cost": 0.85,
+  "time": 5,
+  "category": "Lunch",
+  "equip": [],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "bread": "2 slices",
+    "hummus": "50 g",
+    "carrot": "1"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Wash and grate carrot.",
+    "Spread hummus on vegan bread.",
+    "Fill with carrot and serve."
+  ],
+  "dinner": false
+},
+{
+  "id": 195,
+  "name": "Pea and potato soup",
+  "cost": 0.79,
+  "time": 25,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "potatoes": "200 g",
+    "frozen peas": "100 g",
+    "onion": "1/2",
+    "stock cube": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Soften chopped onion in oil.",
+    "Add diced potatoes, vegan stock and 400 ml water; simmer until tender.",
+    "Add peas, cook thoroughly and mash to desired texture."
+  ],
+  "dinner": true
+},
+{
+  "id": 196,
+  "name": "Cheesy carrot fritters",
+  "cost": 0.92,
+  "time": 15,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "carrot": "2",
+    "eggs": "1",
+    "flour": "30 g",
+    "cheese": "25 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Grate carrot and vegetarian cheese.",
+    "Mix with egg and flour.",
+    "Fry small flattened spoonfuls in oil until golden and cooked through."
+  ],
+  "dinner": true
+},
+{
+  "id": 197,
+  "name": "Crispy chickpea snack bowl",
+  "cost": 0.75,
+  "time": 20,
+  "category": "Snacks & desserts",
+  "equip": [
+    "air fryer"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "chickpeas": "150 g",
+    "smoked paprika": "1/2 tsp",
+    "ground cumin": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Drain chickpeas and pat dry.",
+    "Toss with oil and spices.",
+    "Air fry at 190°C for 12–16 minutes, shaking regularly."
+  ],
+  "dinner": false
+},
+{
+  "id": 198,
+  "name": "Tomato and onion savoury pancakes",
+  "cost": 0.7,
+  "time": 20,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "flour": "75 g",
+    "tomatoes": "1",
+    "onion": "1/2",
+    "ground cumin": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Whisk flour with about 120 ml water and cumin.",
+    "Stir in finely chopped tomato and onion.",
+    "Fry thin pancakes on both sides until cooked through."
+  ],
+  "dinner": true
+},
+{
+  "id": 199,
+  "name": "Garlic mushroom toast",
+  "cost": 0.95,
+  "time": 12,
+  "category": "Lunch",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "mushrooms": "120 g",
+    "bread": "2 slices",
+    "garlic": "1 clove"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Slice mushrooms and fry in oil until golden.",
+    "Add crushed garlic and cook briefly.",
+    "Serve on vegan toast."
+  ],
+  "dinner": false
+},
+{
+  "id": 200,
+  "name": "Cinnamon banana rice pudding",
+  "cost": 0.65,
+  "time": 25,
+  "category": "Snacks & desserts",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "rice": "50 g",
+    "milk": "250 ml",
+    "banana": "1",
+    "ground cinnamon": "1/4 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Simmer rice gently in milk, stirring often until soft; add water if needed.",
+    "Mash banana and stir in.",
+    "Finish with cinnamon and serve hot."
+  ],
+  "dinner": false
+},
+{
+  "id": 201,
+  "name": "Roasted cauliflower and chickpea wraps",
+  "cost": 1.35,
+  "time": 30,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "oven"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "cauliflower": "180 g",
+    "chickpeas": "100 g",
+    "wraps": "2",
+    "curry powder": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 210°C (190°C fan).",
+    "Toss cauliflower florets and drained chickpeas with oil and curry powder.",
+    "Roast until tender and golden, then fill vegan wraps."
+  ],
+  "dinner": true
+},
+{
+  "id": 202,
+  "name": "Spinach and tomato orzo",
+  "cost": 1.25,
+  "time": 20,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "orzo": "85 g",
+    "spinach": "60 g",
+    "tinned tomatoes": "200 g",
+    "garlic": "1 clove"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook egg-free orzo as directed.",
+    "Simmer garlic and tomatoes in oil for 8 minutes.",
+    "Wilt spinach into sauce and stir in drained orzo."
+  ],
+  "dinner": true
+},
+{
+  "id": 203,
+  "name": "Lemon broccoli couscous",
+  "cost": 1.15,
+  "time": 15,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "couscous": "75 g",
+    "broccoli": "150 g",
+    "lemon": "1/2",
+    "chickpeas": "80 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Prepare couscous according to packet.",
+    "Steam broccoli until tender and heat drained chickpeas.",
+    "Toss together with lemon juice and oil."
+  ],
+  "dinner": true
+},
+{
+  "id": 204,
+  "name": "Sweet potato and lentil soup",
+  "cost": 0.95,
+  "time": 30,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "sweet potatoes": "200 g",
+    "red lentils": "60 g",
+    "onion": "1/2",
+    "ground cumin": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Soften chopped onion in oil.",
+    "Add diced sweet potato, rinsed lentils, cumin and 450 ml water.",
+    "Simmer until soft and mash to desired texture."
+  ],
+  "dinner": true
+},
+{
+  "id": 205,
+  "name": "Baked tomato and feta beans",
+  "cost": 1.75,
+  "time": 25,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "oven"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "butter beans": "150 g",
+    "tinned tomatoes": "200 g",
+    "feta": "40 g",
+    "dried oregano": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 200°C (180°C fan).",
+    "Mix drained beans, tomatoes and oregano in an ovenproof dish.",
+    "Top with vegetarian feta and bake until bubbling, about 20 minutes."
+  ],
+  "dinner": true
+},
+{
+  "id": 206,
+  "name": "Chicken and vegetable barley soup",
+  "cost": 1.95,
+  "time": 40,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "120 g",
+    "pearl barley": "50 g",
+    "carrot": "1",
+    "onion": "1/2",
+    "stock cube": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Soften chopped onion and carrot in oil.",
+    "Add diced chicken, rinsed barley and 500 ml stock.",
+    "Simmer until barley is tender and chicken reaches 75°C, adding water as needed."
+  ],
+  "dinner": true
+},
+{
+  "id": 207,
+  "name": "Air fryer lemon pepper salmon",
+  "cost": 2.95,
+  "time": 20,
+  "category": "Fish & seafood",
+  "equip": [
+    "air fryer"
+  ],
+  "tags": [],
+  "ings": {
+    "salmon": "120 g",
+    "courgette": "1",
+    "lemon": "1/2",
+    "ground black pepper": "1 pinch"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Slice courgette and toss with oil.",
+    "Season salmon with lemon and pepper; air fry with courgette at 180°C.",
+    "Check salmon is opaque and flakes throughout, typically 10–15 minutes."
+  ],
+  "dinner": true
+},
+{
+  "id": 208,
+  "name": "Warm beetroot and lentil bowl",
+  "cost": 1.25,
+  "time": 15,
+  "category": "Lunch",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "cooked beetroot": "150 g",
+    "lentils": "150 g cooked",
+    "lemon": "1/2",
+    "spinach": "50 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Dice beetroot.",
+    "Heat cooked lentils in a pan until steaming and wilt spinach.",
+    "Toss with beetroot and lemon juice."
+  ],
+  "dinner": false
+},
+{
+  "id": 209,
+  "name": "Courgette and tomato pasta",
+  "cost": 1.05,
+  "time": 20,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "pasta": "100 g",
+    "courgette": "1",
+    "tinned tomatoes": "150 g",
+    "garlic": "1 clove"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook egg-free pasta as directed.",
+    "Fry sliced courgette and garlic until tender.",
+    "Add tomatoes, simmer 8 minutes and toss with drained pasta."
+  ],
+  "dinner": true
+},
+{
+  "id": 210,
+  "name": "Mediterranean chicken couscous salad",
+  "cost": 2.25,
+  "time": 20,
+  "category": "Meat & chicken",
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "couscous": "75 g",
+    "cucumber": "1/4",
+    "tomatoes": "1",
+    "lemon": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Prepare couscous as directed.",
+    "Fry diced chicken until centre reaches 75°C.",
+    "Mix couscous with chopped vegetables, lemon and chicken."
+  ],
+  "dinner": true
+},
+{
+  "id": 211,
+  "name": "Pear and cinnamon yoghurt bowl",
+  "cost": 0.85,
+  "time": 5,
+  "category": "Breakfast",
+  "equip": [],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "pear": "1",
+    "yoghurt": "150 g",
+    "oats": "30 g",
+    "ground cinnamon": "1 pinch"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Wash and chop pear.",
+    "Spoon yoghurt into a bowl and add pear and oats.",
+    "Dust with cinnamon."
+  ],
+  "dinner": false
+},
+{
+  "id": 212,
+  "name": "Microwave chocolate oat pudding",
+  "cost": 0.75,
+  "time": 7,
+  "category": "Snacks & desserts",
+  "equip": [
+    "microwave"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "oats": "40 g",
+    "milk": "100 ml",
+    "banana": "1",
+    "cocoa powder": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Mash banana in a large microwave-safe bowl.",
+    "Stir in oats, milk and cocoa.",
+    "Microwave in short bursts until thick and steaming, then cool slightly."
+  ],
+  "dinner": false
+},
+{
+  "id": 213,
+  "name": "Roasted pepper and white bean soup",
+  "cost": 1.35,
+  "time": 35,
+  "category": "Vegetarian & vegan",
+  "equip": [
+    "hob",
+    "oven"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "pepper": "2",
+    "butter beans": "150 g",
+    "garlic": "1 clove",
+    "stock cube": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 210°C (190°C fan) and roast sliced peppers with oil until soft.",
+    "Simmer drained beans, garlic and 350 ml vegan stock for 10 minutes.",
+    "Add peppers and mash or blend carefully until desired texture."
+  ],
+  "dinner": true
+}
 ];
