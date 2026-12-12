@@ -5178,4 +5178,499 @@ const recipes = [
   },
   "dinner": true
  }
+,
+{
+  "id": 143,
+  "name": "Chicken tikka rice bowl",
+  "category": "Meat & chicken",
+  "cost": 2.25,
+  "time": 25,
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "rice": "75 g",
+    "yoghurt": "2 tbsp",
+    "curry powder": "1 tsp",
+    "garlic": "1 clove",
+    "lemon": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice according to the packet.",
+    "Mix yoghurt, curry powder, crushed garlic and lemon juice. Coat diced chicken.",
+    "Fry chicken in a little oil for 10–15 minutes, turning until cooked through to 75°C at the centre. Discard unused raw marinade.",
+    "Serve over rice."
+  ],
+  "dinner": true
+},
+{
+  "id": 144,
+  "name": "Beef and broccoli stir-fry",
+  "category": "Meat & chicken",
+  "cost": 2.85,
+  "time": 20,
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "beef strips": "150 g",
+    "broccoli": "120 g",
+    "rice": "75 g",
+    "soy sauce": "1 tbsp",
+    "garlic": "1 clove"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook rice as directed.",
+    "Cut broccoli into small florets and steam until just tender.",
+    "Fry beef strips in hot oil until cooked through, then add crushed garlic, broccoli and soy sauce.",
+    "Toss with a splash of water and serve with rice."
+  ],
+  "dinner": true
+},
+{
+  "id": 145,
+  "name": "Creamy tomato butter bean pasta",
+  "category": "Pasta & rice",
+  "cost": 1.45,
+  "time": 20,
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "pasta": "100 g",
+    "butter beans": "120 g",
+    "tinned tomatoes": "200 g",
+    "garlic": "1 clove"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook egg-free pasta as directed.",
+    "Soften crushed garlic in oil, add tomatoes and drained beans and simmer 10 minutes.",
+    "Mash half the beans into the sauce and loosen with pasta water.",
+    "Drain pasta and toss through the sauce."
+  ],
+  "dinner": true
+},
+{
+  "id": 146,
+  "name": "Lemon garlic prawn spaghetti",
+  "category": "Fish & seafood",
+  "cost": 2.95,
+  "time": 20,
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "pasta": "100 g",
+    "raw prawns": "120 g",
+    "garlic": "2 cloves",
+    "lemon": "1/2",
+    "chilli flakes": "1 pinch"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Cook spaghetti as directed.",
+    "Fry sliced garlic and chilli gently in oil.",
+    "Add thawed raw prawns and cook until pink, opaque and piping hot throughout.",
+    "Toss with drained pasta, lemon juice and a splash of pasta water."
+  ],
+  "dinner": true
+},
+{
+  "id": 147,
+  "name": "Moroccan carrot and chickpea tagine",
+  "category": "Vegetarian & vegan",
+  "cost": 1.35,
+  "time": 30,
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "carrot": "2",
+    "chickpeas": "150 g",
+    "tinned tomatoes": "200 g",
+    "couscous": "70 g",
+    "ground cumin": "1 tsp",
+    "onion": "1/2"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Soften chopped onion and carrot in oil for 5 minutes.",
+    "Stir in cumin, tomatoes and drained chickpeas; simmer covered until carrots are tender.",
+    "Prepare couscous according to packet directions.",
+    "Serve the stew over couscous."
+  ],
+  "dinner": true
+},
+{
+  "id": 148,
+  "name": "Microwave Mexican sweet potato",
+  "category": "Microwave & no-oven",
+  "cost": 1.45,
+  "time": 15,
+  "equip": [
+    "microwave"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "sweet potatoes": "1 large",
+    "black beans": "120 g",
+    "sweetcorn": "50 g",
+    "salsa": "2 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Scrub and prick the sweet potato. Microwave on a safe plate in short bursts, turning until soft throughout.",
+    "Heat drained beans and sweetcorn in a microwave-safe bowl until steaming.",
+    "Split potato carefully and top with beans, corn and salsa."
+  ],
+  "dinner": true
+},
+{
+  "id": 149,
+  "name": "Air fryer paprika halloumi wraps",
+  "category": "Vegetarian & vegan",
+  "cost": 2.15,
+  "time": 20,
+  "equip": [
+    "air fryer"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "halloumi": "80 g",
+    "wraps": "2",
+    "pepper": "1",
+    "yoghurt": "2 tbsp",
+    "smoked paprika": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Slice halloumi and pepper; toss with paprika and a little oil.",
+    "Air fry at 190°C for 8–12 minutes, turning halfway until golden and hot.",
+    "Spread yoghurt on wraps and fill with halloumi and peppers."
+  ],
+  "dinner": true
+},
+{
+  "id": 150,
+  "name": "Apple and cinnamon French toast",
+  "category": "Breakfast",
+  "cost": 0.95,
+  "time": 15,
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "bread": "2 slices",
+    "eggs": "1",
+    "milk": "50 ml",
+    "apple": "1",
+    "ground cinnamon": "1/2 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Whisk egg, milk and half the cinnamon.",
+    "Dip bread in the mixture and fry in a lightly oiled pan on both sides until egg is set.",
+    "Thinly slice apple and soften in the pan with a splash of water and remaining cinnamon.",
+    "Serve over toast."
+  ],
+  "dinner": false
+},
+{
+  "id": 151,
+  "name": "Curried egg and cucumber wraps",
+  "category": "Lunch",
+  "cost": 1.15,
+  "time": 15,
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "eggs": "2",
+    "wraps": "2",
+    "cucumber": "1/4",
+    "yoghurt": "2 tbsp",
+    "curry powder": "1/4 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Boil eggs for 10 minutes, cool and peel.",
+    "Mash with yoghurt and curry powder.",
+    "Slice cucumber and fill wraps with the egg mixture and cucumber."
+  ],
+  "dinner": false
+},
+{
+  "id": 152,
+  "name": "Miso mushroom noodle soup",
+  "category": "Vegetarian & vegan",
+  "cost": 1.65,
+  "time": 20,
+  "equip": [
+    "hob"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "egg-free noodles": "75 g",
+    "mushrooms": "100 g",
+    "miso paste": "1 tbsp",
+    "tofu": "100 g",
+    "spring onion": "1"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Simmer sliced mushrooms in 400 ml water for 5 minutes.",
+    "Add cubed tofu and noodles and cook according to noodle instructions.",
+    "Take off the heat and dissolve miso in a ladle of broth before stirring it back in.",
+    "Top with sliced spring onion."
+  ],
+  "dinner": true
+},
+{
+  "id": 153,
+  "name": "Sausage and apple mash bowl",
+  "category": "Meat & chicken",
+  "cost": 1.95,
+  "time": 30,
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "sausages": "2",
+    "potatoes": "250 g",
+    "apple": "1",
+    "onion": "1/2",
+    "milk": "30 ml"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Boil peeled chopped potatoes until tender.",
+    "Fry sausages, turning until cooked through to 75°C at the centre.",
+    "Add sliced onion and apple to the pan and cook until soft.",
+    "Mash drained potatoes with milk and serve with sausages and apple."
+  ],
+  "dinner": true
+},
+{
+  "id": 154,
+  "name": "Peach and yoghurt oat pot",
+  "category": "Breakfast",
+  "cost": 0.85,
+  "time": 5,
+  "equip": [],
+  "tags": [
+    "vegetarian"
+  ],
+  "ings": {
+    "oats": "40 g",
+    "yoghurt": "150 g",
+    "tinned peaches": "100 g"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Drain peaches and chop.",
+    "Layer oats, yoghurt and peaches in a bowl.",
+    "Eat immediately or cover and refrigerate overnight."
+  ],
+  "dinner": false
+},
+{
+  "id": 155,
+  "name": "Smoky lentil shepherd's pie",
+  "category": "Vegetarian & vegan",
+  "cost": 1.65,
+  "time": 45,
+  "equip": [
+    "hob",
+    "oven"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "lentils": "150 g cooked",
+    "potatoes": "250 g",
+    "carrot": "1",
+    "onion": "1/2",
+    "tinned tomatoes": "150 g",
+    "smoked paprika": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 200°C (180°C fan). Boil chopped potatoes until tender.",
+    "Soften chopped onion and carrot in oil, add paprika, tomatoes and cooked lentils and simmer until thick.",
+    "Mash drained potatoes with oil and a little cooking water.",
+    "Spread mash over lentils in an ovenproof dish and bake 20 minutes until bubbling and golden."
+  ],
+  "dinner": true
+},
+{
+  "id": 156,
+  "name": "Cajun chicken and pepper wraps",
+  "category": "Meat & chicken",
+  "cost": 2.1,
+  "time": 20,
+  "equip": [
+    "hob"
+  ],
+  "tags": [],
+  "ings": {
+    "chicken": "150 g",
+    "pepper": "1",
+    "wraps": "2",
+    "Cajun seasoning": "1 tsp",
+    "yoghurt": "2 tbsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Slice chicken on a separate board and wash hands and utensils.",
+    "Fry chicken and sliced pepper with Cajun seasoning until chicken reaches 75°C at the centre.",
+    "Warm wraps and fill with chicken, pepper and yoghurt."
+  ],
+  "dinner": true
+},
+{
+  "id": 157,
+  "name": "Tuna and white bean lemon bowl",
+  "category": "Lunch",
+  "cost": 1.75,
+  "time": 10,
+  "equip": [],
+  "tags": [],
+  "ings": {
+    "tuna": "100 g",
+    "butter beans": "120 g",
+    "lemon": "1/2",
+    "cucumber": "1/4",
+    "red onion": "1/4"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Drain tuna and beans.",
+    "Dice cucumber and finely slice onion.",
+    "Toss with lemon juice and a little oil and serve."
+  ],
+  "dinner": false
+},
+{
+  "id": 158,
+  "name": "Chocolate banana oat bites",
+  "category": "Snacks & desserts",
+  "cost": 0.7,
+  "time": 20,
+  "equip": [
+    "oven"
+  ],
+  "tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "ings": {
+    "banana": "1",
+    "oats": "60 g",
+    "cocoa powder": "1 tsp"
+  },
+  "basics": [
+    "oil",
+    "water",
+    "salt"
+  ],
+  "steps": [
+    "Heat oven to 190°C (170°C fan).",
+    "Mash banana and mix with oats and cocoa.",
+    "Shape into small flattened bites on a lined tray and bake 12–15 minutes until firm.",
+    "Cool before eating."
+  ],
+  "dinner": false
+}
 ];
