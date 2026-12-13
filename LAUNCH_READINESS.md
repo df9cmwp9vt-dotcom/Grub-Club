@@ -61,6 +61,19 @@ Before publication complete controller identity, purposes, lawful bases, recipie
 
 Official review starting points (not freshly retrieved): https://ico.org.uk/for-organisations/ ; https://www.asa.org.uk/ ; https://www.gov.uk/consumer-protection-rights . Proposed minimal-data launch without accounts or tracking until separately approved. Legal review and current guidance verification outstanding. No live policy or application code changed.
 
+
+## 13 December 2026 — commercial hosting migration
+Verified GitHub Pages commercial restrictions: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits . Keep GitHub as source control, not commercial hosting. Cloudflare's Pages documentation (https://developers.cloudflare.com/pages/, updated 28 November 2026) recommends Workers for new static sites. Investigate Workers static assets first, subject to commercial terms, costs, privacy/DPA and owner approval; not a verified commercial plan.
+Source inspection: manifest scope/start_url and service worker registration are relative; app supports recipe/view query parameters; index.html has absolute GitHub Pages social preview image URL. Browser storage uses gc_ keys and is origin-specific: changing domain will not automatically transfer pantry, favourites, plan or shopping data. Implement optional tested export/import or warn beta testers explicitly.
+Owner steps after brand clearance:
+1. Choose legal operator and domain; check trademarks and renewal costs before purchase.
+2. Review provider terms, commercial eligibility, limits, costs, privacy and billing; create account and enable MFA yourself. Candidate docs: https://developers.cloudflare.com/workers/static-assets/ .
+3. Connect only Grub-Club with minimum permissions; stage first. Prepare explicit static output directory containing HTML, JS, CSS, fonts, icons, manifest, images and approved notices only; exclude internal notes, credentials and .git. No backend required for inspected client-side features.
+4. Verify HTTPS, shell file status/MIME, service worker scope, offline reload, direct recipe links, all 200 recipes, credits, pantry/planner/shopping/delivery and installation. Fix absolute social preview URL and other old-host references. Verify no unapproved tracking and cache updates on installed clients.
+5. Add approved domain via provider dashboard; preserve mail DNS records, verify certificate and canonical redirects. Repeat beta tests on final domain; publish approved notices before separately approved monetisation.
+6. Retain known-good commit/deployment for rollback; verify service worker after rollback. Keep old beta link noncommercial and explain saved-data implications before redirecting.
+Evidence: inspected main index.html, app.js, manifest.webmanifest and sw.js. Source inspection only; no deployment, DNS, account, purchase or browser tests. No application, recipe or photo edits. Provider selection, domain clearance, export/import, staging and production tests remain open.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
