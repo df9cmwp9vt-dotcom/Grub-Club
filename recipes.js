@@ -5205,7 +5205,7 @@ const recipes = [
   "steps": [
     "Cook rice according to the packet.",
     "Mix yoghurt, curry powder, crushed garlic and lemon juice. Coat diced chicken.",
-    "Fry chicken in a little oil for 10–15 minutes, turning until cooked through to 75°C at the centre. Discard unused raw marinade.",
+    "Fry chicken in a little oil for 10–15 minutes, turning until cooked through to 75°C at the centre for 30 seconds; continue cooking if needed. Discard unused raw marinade and wash hands, board and utensils after handling raw chicken.",
     "Serve over rice."
   ],
   "dinner": true
@@ -5518,7 +5518,7 @@ const recipes = [
   ],
   "steps": [
     "Boil peeled chopped potatoes until tender.",
-    "Fry sausages, turning until cooked through to 75°C at the centre.",
+    "Fry sausages, turning until cooked through to 75°C at the centre for 30 seconds.",
     "Add sliced onion and apple to the pan and cook until soft.",
     "Mash drained potatoes with milk and serve with sausages and apple."
   ],
@@ -5610,7 +5610,7 @@ const recipes = [
   ],
   "steps": [
     "Slice chicken on a separate board and wash hands and utensils.",
-    "Fry chicken and sliced pepper with Cajun seasoning until chicken reaches 75°C at the centre.",
+    "Fry chicken and sliced pepper with Cajun seasoning until chicken reaches 75°C at the centre for 30 seconds.",
     "Warm wraps and fill with chicken, pepper and yoghurt."
   ],
   "dinner": true
@@ -5854,7 +5854,7 @@ const recipes = [
   "steps": [
     "Cook rice as directed.",
     "Mix soy, sugar and grated ginger with a splash of water.",
-    "Fry diced chicken until cooked through to 75°C, add sauce and bubble until glossy; serve over rice."
+    "Dice chicken on a separate board, then wash hands and utensils. Fry until the centre reaches 75°C for 30 seconds, add sauce and bubble until glossy; serve over rice."
   ],
   "dinner": true
 },
@@ -5882,7 +5882,7 @@ const recipes = [
   ],
   "steps": [
     "Cook rice as directed.",
-    "Fry mince, breaking it up, until cooked through and piping hot.",
+    "Fry mince, breaking it up, until cooked through and piping hot, reaching 75°C for 30 seconds. Wash hands and utensils after handling raw mince.",
     "Add grated carrot, gochujang and soy; stir for 3 minutes and serve over rice."
   ],
   "dinner": true
@@ -6004,7 +6004,7 @@ const recipes = [
   ],
   "steps": [
     "Slice chicken on a separate board and wash hands and utensils.",
-    "Fry with jerk seasoning until the centre reaches 75°C.",
+    "Fry with jerk seasoning until the centre reaches 75°C for 30 seconds.",
     "Shred cabbage, mix with yoghurt and fill wraps with cooked chicken and slaw."
   ],
   "dinner": true
@@ -6092,7 +6092,7 @@ const recipes = [
   ],
   "steps": [
     "Cook rice noodles as directed.",
-    "Fry sliced chicken until cooked through to 75°C.",
+    "Slice chicken on a separate board, then wash hands and utensils. Fry until the centre reaches 75°C for 30 seconds.",
     "Toss noodles with grated carrot, lime juice, soy and hot chicken."
   ],
   "dinner": true
@@ -6152,7 +6152,7 @@ const recipes = [
   "steps": [
     "Heat oven to 210°C (190°C fan).",
     "Toss small potato chunks in oil and roast 15 minutes.",
-    "Add sliced pepper and chicken with seasoning; roast until potatoes are tender and chicken reaches 75°C."
+    "Add sliced pepper and chicken with seasoning; wash hands and utensils after handling raw chicken. Roast until potatoes are tender and chicken reaches 75°C at the centre for 30 seconds."
   ],
   "dinner": true
 },
@@ -6179,7 +6179,7 @@ const recipes = [
   ],
   "steps": [
     "Cook pasta as directed.",
-    "Fry turkey mince and garlic until mince is cooked through to 75°C.",
+    "Fry turkey mince and garlic until mince is cooked through to 75°C for 30 seconds; wash hands and utensils after handling raw mince.",
     "Add tomatoes, simmer 10 minutes and toss with drained pasta."
   ],
   "dinner": true
@@ -6265,7 +6265,7 @@ const recipes = [
   "steps": [
     "Soften chopped onion in oil and add diced chicken.",
     "Add rinsed lentils, tomatoes and 250 ml water per serving.",
-    "Simmer until lentils are soft and chicken reaches 75°C, adding water as needed."
+    "Simmer until lentils are soft and chicken reaches 75°C at the centre for 30 seconds, adding water as needed."
   ],
   "dinner": true
 },
@@ -6351,7 +6351,7 @@ const recipes = [
   ],
   "steps": [
     "Brown mince thoroughly, breaking up lumps.",
-    "Add rinsed lentils, tomatoes and 150 ml water per serving; simmer until lentils are tender and mince is cooked through.",
+    "Add rinsed lentils, tomatoes and 150 ml water per serving; simmer until lentils are tender and mince is cooked through to 75°C for 30 seconds.",
     "Cook pasta as directed and serve with sauce."
   ],
   "dinner": true
@@ -6435,7 +6435,7 @@ const recipes = [
   ],
   "steps": [
     "Rinse and cook quinoa as directed; cook peas thoroughly.",
-    "Fry diced chicken until centre reaches 75°C.",
+    "Dice chicken on a separate board, then wash hands and utensils. Fry until the centre reaches 75°C for 30 seconds.",
     "Toss quinoa and peas with lemon juice and chicken."
   ],
   "dinner": true
@@ -6521,7 +6521,7 @@ const recipes = [
   ],
   "steps": [
     "Cook rice as directed.",
-    "Fry pork mince until cooked through to 75°C; stir in soy.",
+    "Fry pork mince until cooked through to 75°C for 30 seconds; stir in soy. Wash hands and utensils after handling raw mince before preparing lettuce.",
     "Wash lettuce and fill leaves with rice and mince."
   ],
   "dinner": true
@@ -7093,7 +7093,7 @@ const recipes = [
   "steps": [
     "Soften chopped onion and carrot in oil.",
     "Add diced chicken, rinsed barley and 500 ml stock per serving.",
-    "Simmer until barley is tender and chicken reaches 75°C, adding water as needed."
+    "Simmer until barley is tender and chicken reaches 75°C at the centre for 30 seconds, adding water as needed."
   ],
   "dinner": true
 },
@@ -7211,7 +7211,7 @@ const recipes = [
   ],
   "steps": [
     "Prepare couscous as directed.",
-    "Fry diced chicken until centre reaches 75°C.",
+    "Dice chicken on a separate board, then wash hands and utensils. Fry until the centre reaches 75°C for 30 seconds.",
     "Mix couscous with chopped vegetables, lemon and chicken."
   ],
   "dinner": true
