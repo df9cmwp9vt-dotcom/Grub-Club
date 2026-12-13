@@ -177,6 +177,7 @@ document.addEventListener('click',async event=>{
  if('open' in d){openRecipe(Number(d.open),d.n);return}
  if('save' in d){toggleFav(Number(d.save));return}
  if('close' in d){closeSheet();return}
+ if('homeCollection' in d){reset();state.collection=d.homeCollection;results();$('collection').scrollIntoView({block:'start'});$('collection').setAttribute('tabindex','-1');$('collection').focus({preventScroll:true});return}
  if('collection' in d){state.collection=d.collection;state.visible=12;results();return}
  if('reset' in d){reset();closeSheet();results();return}
  if(b.id==='more'){state.visible+=12;results();return}
