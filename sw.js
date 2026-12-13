@@ -1,7 +1,7 @@
 'use strict';
 const root = self.registration.scope;
 const family = 'grubclub-' + new URL(root).pathname + '-';
-const version = family + 'quick-plates-v16-delivery';
+const version = family + 'quick-plates-v17-cache-fix';
 const shell = ['index.html','guide.html','styles.css','fonts/dosis-latin.woff2','app.js?v=16','recipes.js','kitchen.js','icon.svg','manifest.webmanifest','app-192.png','app-512.png','images/101.jpg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(version).then(cache => cache.addAll(shell.map(path => new Request(new URL(path, root), {cache:'reload'})))).then(() => self.skipWaiting()));
@@ -14,7 +14,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(root)) return;
   const relative = request.url.slice(root.length).split('?')[0];
   const page = request.mode === 'navigate' && ['', 'index.html', 'guide.html'].includes(relative);
-  if (!page && !shell.includes(relative) && !relative.startsWith('images/')) return;
+  if (!page && !shell.some(path => path.split('?')[0] === relative) && !relative.startsWith('images/')) return;
   event.respondWith((async () => {
     const cache = await caches.open(version);
     const key = page ? new URL(relative || 'index.html', root).href : request;
