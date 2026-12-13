@@ -47,6 +47,20 @@ Installation: iPhone Safari > Share > Add to Home Screen; Android Chrome > menu 
 
 Release gate: zero unresolved critical/high defects (food safety, data loss, broken core journeys, unlicensed images, privacy or commercial hosting); document other defects and owner acceptance. Suggested beta cohort 5–10 mixed-device testers including students, families and budget-conscious cooks; no personal data needed in defect reports. No recruitment or outreach performed. Remaining: execute tests, sharing/searchable pages, recipe/photo audits, commercial/legal work and marketing.
 
+
+## 13 December 2026 — UK disclosure drafts (not approved)
+Source inspection: app.js uses gc_ localStorage, clipboard/prompt for shopping lists, Tesco and Sainsbury’s links with empty affiliateUrl fields, YouTube watch links, Wikimedia images and HTTPS service worker registration. No obvious tracking calls in index.html or kitchen.js. Network traffic and hosting retention not tested.
+
+**Draft privacy notice:** Quick Plates is operated by [legal operator and contact]. Your pantry, saved recipes, meal plan and shopping list are stored in your browser. Clearing site data removes these choices. No Quick Plates account is currently required. Our hosting provider [name] may process IP addresses and request logs for delivery and security. External image providers receive technical request information. Retailer and video destinations have their own privacy policies. Copying a shopping list places it on your device clipboard; you decide where to paste it.
+
+Before publication complete controller identity, purposes, lawful bases, recipients, retention, international transfers and safeguards, applicable data rights, ICO complaint route and effective date. Verify network requests, hosting logs and processor terms. Assess UK GDPR and PECR separately; document strictly necessary storage rationale and obtain consent before non-exempt storage/access. Assess children's privacy applicability before student marketing. No tracking activation authorised.
+
+**Draft terms:** Quick Plates provides recipe ideas, estimated ingredient costs and cooking times, meal planning and shopping assistance. Estimates vary by retailer, pack size, season and portion. Check ingredient labels for allergens and dietary suitability and follow safe cooking and storage instructions. Photos may show serving suggestions. Retailers independently handle prices, availability, orders, delivery and refunds. Quick Plates does not fulfil grocery orders. Nothing in these terms restricts statutory consumer rights or liability that cannot lawfully be excluded. [Insert operator identity, contact, complaints process and effective date.] Separate paid-service terms required if introduced.
+
+**Draft affiliate disclosure:** Current proposed wording, subject to verification: “Shopping links take you to external retailers. Quick Plates does not currently receive commission through these links.” Future wording only after approval: “Ad – affiliate link. Quick Plates may earn a commission if you buy through this link.” Label affected links before interaction; do not rely solely on footer disclosure. No agreements or tracking enabled.
+
+Official review starting points (not freshly retrieved): https://ico.org.uk/for-organisations/ ; https://www.asa.org.uk/ ; https://www.gov.uk/consumer-protection-rights . Proposed minimal-data launch without accounts or tracking until separately approved. Legal review and current guidance verification outstanding. No live policy or application code changed.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
