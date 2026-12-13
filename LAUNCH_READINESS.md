@@ -7,8 +7,13 @@ Target: January 2027, subject to testing and approvals. Not launch-ready.
 - Re-fetched committed source; checked allowlist predicate for app.js?v=16, recipes.js and styles.css (accepted), unrelated.js (rejected). Browser/offline and deployment tests not performed.
 - Existing index references app.js?v=16; existing delivery UI retained by leaving app.js untouched.
 
+## 13 December 2026 — home screen
+- Commits 93c3937, d690d7a, a63d787, 4fa82bd: four customer journeys added, responsive layout, budget/quick shortcuts reset stale filters and focus results, cache v18.
+- Re-fetched source checks: {"fourChoices":true,"handler":true,"filterDefinitions":true,"cache":true,"photo199":true,"delivery":true}. Static checks only; no browser, deployment or device tests performed. Existing photo 199 and delivery handler still present. Recipe data not edited.
+- Used existing 20-minute and £1.50 filters rather than inventing new thresholds; estimates labelled. Small additive changes made on main for testability.
+
 ## Remaining checklist
-- [ ] Four-choice home screen and mobile UX; preserve all 200 recipes and pantry/planner/shopping/delivery.
+- [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
 - [ ] Sharing and searchable recipe pages.
 - [ ] Browser, offline, performance and installation tests/guidance.
