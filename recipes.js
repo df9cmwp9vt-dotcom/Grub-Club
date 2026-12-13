@@ -5487,7 +5487,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Simmer sliced mushrooms in 400 ml water for 5 minutes.",
+    "Simmer sliced mushrooms in 400 ml water per serving for 5 minutes.",
     "Add cubed tofu and noodles and cook according to noodle instructions.",
     "Take off the heat and dissolve miso in a ladle of broth before stirring it back in.",
     "Top with sliced spring onion."
@@ -5700,7 +5700,7 @@ const recipes = [
   ],
   "steps": [
     "Soften chopped onion and carrot in oil.",
-    "Add rinsed lentils, cumin and 400 ml water; simmer until lentils are soft.",
+    "Add rinsed lentils, cumin and 400 ml water per serving; simmer until lentils are soft.",
     "Mash with a fork and season."
   ],
   "dinner": true
@@ -6264,7 +6264,7 @@ const recipes = [
   ],
   "steps": [
     "Soften chopped onion in oil and add diced chicken.",
-    "Add rinsed lentils, tomatoes and 250 ml water.",
+    "Add rinsed lentils, tomatoes and 250 ml water per serving.",
     "Simmer until lentils are soft and chicken reaches 75°C, adding water as needed."
   ],
   "dinner": true
@@ -6351,7 +6351,7 @@ const recipes = [
   ],
   "steps": [
     "Brown mince thoroughly, breaking up lumps.",
-    "Add rinsed lentils, tomatoes and 150 ml water; simmer until lentils are tender and mince is cooked through.",
+    "Add rinsed lentils, tomatoes and 150 ml water per serving; simmer until lentils are tender and mince is cooked through.",
     "Cook pasta as directed and serve with sauce."
   ],
   "dinner": true
@@ -6579,7 +6579,7 @@ const recipes = [
   ],
   "steps": [
     "Cook rice as directed.",
-    "Simmer rinsed lentils, grated carrot and curry powder in 300 ml water.",
+    "Simmer rinsed lentils, grated carrot and curry powder in 300 ml water per serving.",
     "Stir until lentils are soft and serve over rice."
   ],
   "dinner": true
@@ -6758,7 +6758,7 @@ const recipes = [
   ],
   "steps": [
     "Soften chopped onion in oil.",
-    "Add diced potatoes, vegan stock and 400 ml water; simmer until tender.",
+    "Add diced potatoes, vegan stock made with 400 ml water per serving; simmer until tender.",
     "Add peas, cook thoroughly and mash to desired texture."
   ],
   "dinner": true
@@ -6848,7 +6848,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Whisk flour with about 120 ml water and cumin.",
+    "Whisk flour with about 120 ml water per serving and cumin.",
     "Stir in finely chopped tomato and onion.",
     "Fry thin pancakes on both sides until cooked through."
   ],
@@ -7033,7 +7033,7 @@ const recipes = [
   ],
   "steps": [
     "Soften chopped onion in oil.",
-    "Add diced sweet potato, rinsed lentils, cumin and 450 ml water.",
+    "Add diced sweet potato, rinsed lentils, cumin and 450 ml water per serving.",
     "Simmer until soft and mash to desired texture."
   ],
   "dinner": true
@@ -7092,7 +7092,7 @@ const recipes = [
   ],
   "steps": [
     "Soften chopped onion and carrot in oil.",
-    "Add diced chicken, rinsed barley and 500 ml stock.",
+    "Add diced chicken, rinsed barley and 500 ml stock per serving.",
     "Simmer until barley is tender and chicken reaches 75°C, adding water as needed."
   ],
   "dinner": true
@@ -7301,7 +7301,7 @@ const recipes = [
   ],
   "steps": [
     "Heat oven to 210°C (190°C fan) and roast sliced peppers with oil until soft.",
-    "Simmer drained beans, garlic and 350 ml vegan stock for 10 minutes.",
+    "Simmer drained beans, garlic and 350 ml vegan stock per serving for 10 minutes.",
     "Add peppers and mash or blend carefully until desired texture."
   ],
   "dinner": true
