@@ -21,6 +21,32 @@ Target: January 2027, subject to testing and approvals. Not launch-ready.
 - Commit d8d7cd6fe1f18ef1fd24a73679bcfa658796c5a9: clarified 75°C for 30 seconds cooking guidance in 15 poultry, sausage and mince recipes (IDs 143, 153, 156, 164, 165, 169, 172, 174, 175, 178, 181, 184, 187, 206, 210); added raw-meat hygiene guidance where applicable. Used existing UK-style guidance already present in recipe 87; independent source verification and broader safety review still pending.
 - Pre-write JSON comparison confirmed only steps changed, preserving all other fields including photo credits; 200 recipes and unique IDs. Re-fetched main: 200 recipes, 200 unique IDs; all 15 target methods contain temperature and holding time: true. No physical cooking, browser or deployment tests. Remaining: earlier meat recipes, rice storage, fish, beans, allergens and portion tests. No cache changes; recipe update delivery remains to be tested.
 
+## 13 December 2026 — beta acceptance and installation protocol
+Source inspection: index.html contains four journeys and manifest link; app.js persists device data under gc_ keys, has clipboard fallbacks, delivery modes and HTTPS service-worker registration; sw.js v18 precaches the shell. No app or image files changed.
+
+Beta URL: https://df9cmwp9vt-dotcom.github.io/Grub-Club/ (deployment not verified). Record date, commit, device/OS/browser, viewport, actual result, screenshot and severity. All cases below are NOT RUN.
+
+| ID | Test | Expected |
+|---|---|---|
+| B01 | iOS Safari, Android Chrome, desktop at 320–430px and wider | Four choices readable; no overflow |
+| B02 | Each home choice after conflicting filters | Pantry/planner open; budget/quick reset filters |
+| B03 | Search chicken, curry powder, garlic, rice; refresh pantry | Relevant matches and persisted ingredients |
+| B04 | Servings 1/2/4/8 and cooking mode | Quantities scale; safety temperatures/times unchanged |
+| B05 | Missing/all ingredients, tick and copy shopping list | Correct exclusions, combined units, clipboard fallback |
+| B06 | Delivery missing/all and retailer link | Correct list; no purchase initiated |
+| B07 | Plan meals, save favourites, reload | State persists without duplication |
+| B08 | All 200 IDs; compare cards/details | No missing recipes; correct photos/credits; record placeholders |
+| B09 | Online load, worker activation, offline reload | Shell/local recipes work; external services may fail |
+| B10 | Install, reopen, deploy newer version | Correct icon/name; updated assets; retained data |
+| B11 | Keyboard, screen reader, 200% zoom | Labelled controls, visible focus, dismissible dialogs |
+| B12 | Slow network, cold/warm loads | No core failures; measure LCP and CLS (targets 2.5s and 0.1) |
+| B13 | Share recipe to fresh browser; crawl inspection | Direct recipe link and unique metadata; implementation pending |
+| B14 | Notices and network requests | Approved disclosures; no unapproved tracking/ads/payments |
+
+Installation: iPhone Safari > Share > Add to Home Screen; Android Chrome > menu > Install app or Add to Home screen if offered. Desktop Chrome/Edge may offer installation in address bar/menu. Browser use remains available. Menu wording varies; verify on real devices. Do not clear site data without warning: pantry, favourites, plan and shopping list are device-local. External services may not work offline.
+
+Release gate: zero unresolved critical/high defects (food safety, data loss, broken core journeys, unlicensed images, privacy or commercial hosting); document other defects and owner acceptance. Suggested beta cohort 5–10 mixed-device testers including students, families and budget-conscious cooks; no personal data needed in defect reports. No recruitment or outreach performed. Remaining: execute tests, sharing/searchable pages, recipe/photo audits, commercial/legal work and marketing.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
