@@ -12,6 +12,11 @@ Target: January 2027, subject to testing and approvals. Not launch-ready.
 - Re-fetched source checks: {"fourChoices":true,"handler":true,"filterDefinitions":true,"cache":true,"photo199":true,"delivery":true}. Static checks only; no browser, deployment or device tests performed. Existing photo 199 and delivery handler still present. Recipe data not edited.
 - Used existing 20-minute and £1.50 filters rather than inventing new thresholds; estimates labelled. Small additive changes made on main for testability.
 
+## 13 December 2026 — recipe quantity audit, batch 1
+- Commit e0b8f70a7b3be577995564e63d770d38e65e9a37: clarified fixed liquid amounts as per serving in recipes 152, 159, 178, 181, 189, 195, 198, 204, 206, 213; corrected ambiguous double-stock wording in 195. No ingredient amounts, photos, IDs, tags or other fields changed in the pre-commit comparison.
+- Re-fetched main: 200 recipes, 200 unique IDs; all ten revised methods contain per-serving guidance: true. Initial structural audit found no missing names, ingredients, methods or nonpositive price/time; 121 recipes meet each existing budget (≤£1.50) and quick (≤20 min) filter independently. No obvious milk/cheese/egg/butter/yoghurt/honey ingredient keys in vegan-tagged recipes; this is not an allergen or dietary certification.
+- Reviewed meat/fish cooking instructions by source inspection. Further work: standardise UK temperature/holding-time guidance (including poultry/mince), verify stock preparation, cooked rice storage, canned versus dried beans, allergens and ingredient substitutions; review earlier recipes for fixed method quantities and test scaling at 1, 2, 4 and 8 servings. No physical cooking, browser, deployment or device tests performed. Photo workstream untouched except shared recipe file edited with fresh SHA and exact method-only replacements.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
