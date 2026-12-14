@@ -122,6 +122,12 @@ Evidence: inspected main index.html and app.js; four home journeys, estimated th
 - [ ] Design and implement secure linked accounts on a separate branch after backend selection; no live accounts, payments, tracking or external agreements without approval.
 - [ ] Add Family privacy/terms, parent marketing, retailer workflow and provisional pricing to handover. All Family functional/security tests NOT RUN.
 
+## 14 December 2026 — Family sharing source verification and logic tests
+- Confirmed main contains Family sharing in recipe, weekly planner and shopping list; app commit 21cfac74b5f0c252178b7a2adfc961148ad2056f and worker commit 893a54303858e7c88df79fafd82496231a4e4ab8 reported in prior run. Current app blob 5fd60d29ff3e5f8a65ff3e0446135040b8dd66c9; worker cache v20-family.
+- Executed actual fetched recipes.js, kitchen.js and extracted familyRows function in a JavaScript isolate with synthetic state: 1,605 assertions passed, zero failed. Includes 200 unique recipe IDs, nonempty all-ingredient rows and empty missing rows with fully stocked pantry for every recipe at 1/2/4/8 servings (1,600 assertions), two-day repeated recipe aggregation, state immutability, shopping all and still-to-buy filtering. Weekly example: 400 g pasta, 800 g tinned tomatoes, 100 g cheese, salt and oil as needed; shopping example 100 g + 200 g rice = 300 g. This is logic testing, not browser testing or validation of nutritional/physical quantity correctness.
+- Source review confirms native share cancellation handling, clipboard/prompt fallback, encoded email/WhatsApp links and ordinary retailer destinations. These paths were not executed. Mobile layout, real sharing, mixed-unit and alternative quantity correctness, deployment, cache refresh, and complete regression suite remain open. No account backend exists; secure linked accounts remain gated on backend selection and owner approval of external services.
+- No application, recipe, photo or cache changes this batch; no commercial activation. Next: test actual UI and quantity edge cases; prepare backend schema and access-control tests separately.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
