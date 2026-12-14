@@ -106,7 +106,7 @@ const recipes = [
    "Push vegetables to one side, add beaten eggs and stir until fully set.",
    "Add rice and soy sauce; stir until everything is steaming hot."
   ],
-  "note": "For leftover rice, refrigerate quickly and use within 24 hours. Reheat only once until steaming hot.",
+  "note": "For leftover rice, divide into small portions and chill promptly (aim for within an hour). Use refrigerated rice within 24 hours; if reheating, do so once only and heat until piping hot throughout.",
   "video": {
    "youtubeId": "tn0YTv4S9vI",
    "topic": "Egg fried rice"
@@ -741,7 +741,7 @@ const recipes = [
    "Heat baked beans in a saucepan until piping hot.",
    "Combine everything in a bowl and serve."
   ],
-  "note": "Use freshly cooked rice, or follow safe chilled-rice handling rules.",
+  "note": "For leftover rice, divide into small portions and chill promptly (aim for within an hour). Use refrigerated rice within 24 hours; if reheating, do so once only and heat until piping hot throughout.",
   "video": {
    "youtubeId": "UuK2RKlt23c",
    "topic": "Baked beans and rice"
@@ -863,7 +863,7 @@ const recipes = [
    "Cook chicken in a hot pan with a little oil until completely cooked through (75°C at its centre if measured).",
    "Add frozen vegetables and cook until hot throughout. Add rice and soy sauce and stir-fry until steaming hot."
   ],
-  "note": "Do not wash raw chicken. Handle cooked rice safely; use freshly cooked rice or follow chilled rice storage guidance.",
+  "note": "Do not wash raw chicken. For leftover rice, divide into small portions and chill promptly (aim for within an hour). Use refrigerated rice within 24 hours; if reheating, do so once only and heat until piping hot throughout.",
   "video": {
    "youtubeId": "wGchwPHWvs4",
    "topic": "Chicken fried rice"
@@ -1183,7 +1183,7 @@ const recipes = [
    "Fry chicken in a little oil until fully cooked (75°C at its centre if measured).",
    "Stir in tomatoes, simmer for 5 minutes and serve over freshly cooked rice."
   ],
-  "note": "Ensure chicken is fully cooked; refrigerate cooked rice promptly if saving leftovers.",
+  "note": "Ensure chicken is fully cooked. For leftover rice, divide into small portions and chill promptly (aim for within an hour). Use refrigerated rice within 24 hours; if reheating, do so once only and heat until piping hot throughout.",
   "video": {
    "youtubeId": "m2xqFkXp7lw",
    "topic": "One-pan Spanish chicken rice"
