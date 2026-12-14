@@ -91,6 +91,12 @@ Evidence: inspected main index.html and app.js; four home journeys, estimated th
 - Re-fetched main and confirmed button, handler, existing deep-link parser, delivery handler and photo 199 branch present; worker content exactly matches intended update. Recipe file not edited. URL execution test could not run in connector environment (URL global unavailable); browser, clipboard, deployment, offline and full regression tests not performed. No photo sourcing or image changes intended.
 - Remaining: B13 test copied link in clean browser and clipboard-denied fallback, verify all 200 IDs and mobile layout, implement searchable static recipe pages and metadata separately. No commercial activation.
 
+## 14 December 2026 — recipe safety audit, batch 3
+- Recipe commit 4f2da692fb33f4c462e00efd8b187a2201dcdb47 updates leftover-rice notes in IDs 3, 19, 22 and 30: prompt chilling, 24-hour refrigerated limit and single thorough reheat. Preserved chicken hygiene warnings.
+- Verified FSA consumer guidance on 14 December: https://www.food.gov.uk/print/pdf/node/4286#page=2 ; also independently confirmed the 75°C/30-second combination used in batch 2 against https://www.food.gov.uk/safety-hygiene/cooking-your-food?ContensisTextOnly=true .
+- Parsed current recipe array and inspected rice/kidney bean entries. Pre-write comparison proved all fields except the four intended notes unchanged; 200 recipes and 200 unique IDs. Re-fetched committed recipe file and verified exact content and count. No app, image or worker edits; current worker refreshes recipes network-first. No browser, deployment, offline or cooking tests performed.
+- Remaining: extend rice storage notes to other rice dishes, review canned/dried bean ambiguity, earlier poultry/mince, frozen vegetables and allergens; verify note visibility and portion scaling in beta. No image sourcing duplicated.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
