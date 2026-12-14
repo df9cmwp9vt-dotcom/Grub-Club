@@ -299,7 +299,7 @@ const recipes = [
    "Add drained kidney beans, tomatoes and a pinch of chilli powder.",
    "Simmer for 12–15 minutes until hot throughout. Serve over rice."
   ],
-  "note": "Use tinned, ready-cooked kidney beans. Never use uncooked dried kidney beans without proper soaking and boiling.",
+  "note": "Use tinned, ready-cooked kidney beans. Never use uncooked dried kidney beans without proper soaking and boiling. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "tJSuM6PtQy4",
    "topic": "One-pot bean chilli"
@@ -625,7 +625,7 @@ const recipes = [
    "Add curry powder and stir for 30 seconds.",
    "Add drained chickpeas and tomatoes and simmer for 12–15 minutes until piping hot. Serve with rice."
   ],
-  "note": "Adjust curry powder to taste; confirm packaged spice allergens.",
+  "note": "Adjust curry powder to taste; confirm packaged spice allergens. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "En7VUhewK1o",
    "topic": "Tomato and chickpea curry"
@@ -2073,7 +2073,7 @@ const recipes = [
    "Fry sliced mushrooms until soft and cook peas thoroughly.",
    "Combine with rice and soy sauce until steaming hot."
   ],
-  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
+  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "DuEuBaVArL0",
    "topic": "Mushroom fried rice"
@@ -2153,7 +2153,7 @@ const recipes = [
    "Add dry rice, tomatoes, water and stock cube, following rice packet liquid guidance.",
    "Simmer covered until rice is cooked, stirring and adding water as needed."
   ],
-  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
+  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "KDbZV4IXTH0",
    "topic": "One-pot tomato rice"
@@ -2358,7 +2358,7 @@ const recipes = [
    "Drain and cube tofu; pan-fry until golden.",
    "Cook frozen veg thoroughly and combine with rice, tofu and soy sauce."
   ],
-  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
+  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "XORa7QtjRi8",
    "topic": "Sweet and salty tofu rice bowl"
@@ -2637,7 +2637,7 @@ const recipes = [
    "Heat drained canned beans, sweetcorn and tomatoes together in a suitable bowl until piping hot.",
    "Combine with cooked rice."
   ],
-  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
+  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "ESJnmZJa9T8",
    "topic": "Building a vegetarian burrito bowl"
@@ -3173,7 +3173,7 @@ const recipes = [
    "Fry diced onion and beef mince, breaking it up until it is fully cooked.",
    "Add tomatoes and simmer for 10 minutes; serve over rice."
   ],
-  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
+  "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "Fuc9tD5Hq-g",
    "topic": "One-pan minced beef and rice"
@@ -3402,7 +3402,7 @@ const recipes = [
    "Heat a little oil in a frying pan and fry the chicken pieces, turning to brown them. Stir in the garlic and curry powder for 30 seconds.",
    "Add a splash of water and simmer, stirring, until the chicken is thoroughly cooked and the sauce lightly coats it. Spoon over the freshly cooked rice."
   ],
-  "note": "Keep raw chicken separate from ready-to-eat food. Cook chicken to 75°C at the centre for 30 seconds. If you do not have a thermometer, check that it is steaming hot throughout, there is no pink meat and the juices run clear.",
+  "note": "Keep raw chicken separate from ready-to-eat food. Cook chicken to 75°C at the centre for 30 seconds. If you do not have a thermometer, check that it is steaming hot throughout, there is no pink meat and the juices run clear. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
    "youtubeId": "iIDRzRRDvTQ",
    "topic": "Chicken curry served with rice"
@@ -3485,6 +3485,7 @@ const recipes = [
    "Stir in the rice and 150 ml water per serving, or the amount recommended on your rice packet. Bring to a simmer, cover and cook on low for 12–15 minutes.",
    "Check the rice is tender and the chicken is steaming hot throughout, with no pink meat and clear juices. Add a splash of water and continue cooking if needed. Rest covered for 5 minutes, then fluff with a fork."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "basics": [
    "oil",
    "water",
@@ -3657,6 +3658,7 @@ const recipes = [
    "Stir in the rice, add stock a ladle at a time and stir frequently. Let each addition mostly absorb. Cook for 18–22 minutes until tender with a slight bite.",
    "Off the heat, stir in grated vegetarian cheese and a splash of stock. Top with the reserved mushrooms."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "basics": [
    "oil"
   ],
@@ -3823,6 +3825,7 @@ const recipes = [
    "Heat a little oil in a frying pan. Cook the salmon skin-side down for 4–6 minutes, then turn and cook until the centre is opaque and flakes easily.",
    "Stir ginger and soy sauce with a splash of water in the pan for 30 seconds. Flake the salmon over the rice and add cucumber and dressing."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "basics": [
    "oil",
    "water"
@@ -5113,6 +5116,7 @@ const recipes = [
    "Return the chicken and its juices. Add the mustard, tarragon and enough water to come part-way up the chicken. Cover and simmer gently until cooked through and steaming hot throughout, about 10–15 minutes.",
    "Lift the lid and let the liquid reduce until there is just a spoonful or two per serving. Lower the heat, fold in the crème fraîche and spoon the sauce and chicken over the rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "basics": [
    "oil",
    "water"
@@ -5208,6 +5212,7 @@ const recipes = [
     "Fry chicken in a little oil for 10–15 minutes, turning until cooked through to 75°C at the centre for 30 seconds; continue cooking if needed. Discard unused raw marinade and wash hands, board and utensils after handling raw chicken.",
     "Serve over rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -5238,6 +5243,7 @@ const recipes = [
     "Fry beef strips in hot oil until cooked through, then add crushed garlic, broccoli and soy sauce.",
     "Toss with a splash of water and serve with rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -5765,6 +5771,7 @@ const recipes = [
     "Simmer drained beans, tomatoes and paprika for 8 minutes.",
     "Fold in rice and heat through."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -5856,6 +5863,7 @@ const recipes = [
     "Mix soy, sugar and grated ginger with a splash of water.",
     "Dice chicken on a separate board, then wash hands and utensils. Fry until the centre reaches 75°C for 30 seconds, add sauce and bubble until glossy; serve over rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -5885,6 +5893,7 @@ const recipes = [
     "Fry mince, breaking it up, until cooked through and piping hot, reaching 75°C for 30 seconds. Wash hands and utensils after handling raw mince.",
     "Add grated carrot, gochujang and soy; stir for 3 minutes and serve over rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -5917,6 +5926,7 @@ const recipes = [
     "Fry cubed tofu and sliced pepper in oil.",
     "Add curry paste and coconut milk; simmer 10 minutes until hot and serve with rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -5978,6 +5988,7 @@ const recipes = [
     "Cook rice separately according to packet.",
     "Slowly fry sliced onion until golden, then mix rice, lentils and cumin and top with onion."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -6035,6 +6046,7 @@ const recipes = [
     "Simmer tomatoes and paprika for 8 minutes.",
     "Fold in drained sardines and heat through; serve over rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -6295,6 +6307,7 @@ const recipes = [
     "Pan-fry salmon until opaque and flakes throughout.",
     "Serve over rice with edamame and soy."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -6524,6 +6537,7 @@ const recipes = [
     "Fry pork mince until cooked through to 75°C for 30 seconds; stir in soy. Wash hands and utensils after handling raw mince before preparing lettuce.",
     "Wash lettuce and fill leaves with rice and mince."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -6582,6 +6596,7 @@ const recipes = [
     "Simmer rinsed lentils, grated carrot and curry powder in 300 ml water per serving.",
     "Stir until lentils are soft and serve over rice."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": true
 },
 {
@@ -6912,6 +6927,7 @@ const recipes = [
     "Mash banana and stir in.",
     "Finish with cinnamon and serve hot."
   ],
+  "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "dinner": false
 },
 {
