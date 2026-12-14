@@ -59,10 +59,10 @@ function ranked(s){
 function part(value){
   const m=value.match(/^(\d+\/\d+|\d+(?:\.\d+)?|half|quarter)\b\s*(.*)$/i);if(!m)return null;
   const n=m[1]==='half'?.5:m[1]==='quarter'?.25:m[1].includes('/')?m[1].split('/').reduce((a,b)=>Number(a)/Number(b)):Number(m[1]);
-  return {n,unit:m[2].trim().replace(/^(cloves|slices|packets|portions|tins|pouches)\b/,word=>word==='pouches'?'pouch':word.slice(0,-1))};
+  return {n,unit:m[2].trim().replace(/^(small|large) tins\b/,'$1 tin').replace(/^leaves\b/,'leaf').replace(/^(cloves|slices|packets|portions|tins|pouches)\b/,word=>word==='pouches'?'pouch':word.slice(0,-1))};
 }
 function formatQty(n,unit){
-  let u=unit.replace(/^(clove|slice|tin|packet|portion|pouch)\b/,w=>n>1?(w==='pouch'?w+'es':w+'s'):w).replace(/^(small|large) tin$/,w=>n>1?w+'s':w);
+  let u=unit.replace(/^(clove|slice|tin|packet|portion|pouch)\b/,w=>n>1?(w==='pouch'?w+'es':w+'s'):w).replace(/^(small|large) tin$/,w=>n>1?w+'s':w).replace(/^leaf\b/,w=>n>1?'leaves':w);
   return [Number(n.toFixed(2)),u].filter(x=>x!=='').join(' ');
 }
 const scaled=(qty,n)=>qty.split(' or ').map(v=>{const p=part(v);return p?formatQty(p.n*n,p.unit):v}).join(' or ');
