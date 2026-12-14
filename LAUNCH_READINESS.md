@@ -107,6 +107,11 @@ Evidence: inspected main index.html and app.js; four home journeys, estimated th
 - Fresh SHA used. Parsed before/after comparison checked every field against expected values: only notes changed, existing warnings retained, 200 recipes and 200 unique IDs. Re-fetched committed recipe source and confirmed exact content match. No image, method, ingredient, app or cache edits.
 - Remaining: review earlier poultry/mince, frozen vegetables, allergens and quantity scaling; verify notes visible in browser, cache refresh and actual cooking. No browser, deployment or physical cooking tests performed. Photo workstream untouched.
 
+## 14 December 2026 — recipe safety audit, batch 6
+- Recipe commit 18822404141aba91ae3ad6ba6087ff7e9093b831: standardised 75°C at the centre for 30 seconds in 25 earlier poultry, sausage and mince recipes (21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 77, 78, 79, 80, 81, 82, 102, 104, 111, 119, 126, 132, 141). Existing recipe 87 already contains this guidance. Used FSA guidance verified in batch 3; no fresh external retrieval.
+- Fresh blob SHA used; exact unique step replacements and parsed comparison confirmed only intended steps changed, 200 recipes and 200 unique IDs. Re-fetched main and confirmed exact content match. No photo, ingredient, note, app or cache edits. No browser, deployment or physical cooking tests performed.
+- Remaining: raw meat hygiene consistency, frozen vegetables, allergens, quantity scaling and note visibility; verify cache refresh and actual cooking. Photo sourcing untouched.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
