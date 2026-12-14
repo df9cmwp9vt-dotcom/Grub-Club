@@ -97,6 +97,11 @@ Evidence: inspected main index.html and app.js; four home journeys, estimated th
 - Parsed current recipe array and inspected rice/kidney bean entries. Pre-write comparison proved all fields except the four intended notes unchanged; 200 recipes and 200 unique IDs. Re-fetched committed recipe file and verified exact content and count. No app, image or worker edits; current worker refreshes recipes network-first. No browser, deployment, offline or cooking tests performed.
 - Remaining: extend rice storage notes to other rice dishes, review canned/dried bean ambiguity, earlier poultry/mince, frozen vegetables and allergens; verify note visibility and portion scaling in beta. No image sourcing duplicated.
 
+## 14 December 2026 — recipe safety audit, batch 4
+- Recipe commit 431f2d2814added307b61892b505971c4a045b2b clarifies canned, drained weights for previously ambiguous kidney beans, butter beans and chickpeas in 17 recipes (8, 14, 16, 20, 140, 145, 147, 157, 163, 173, 186, 190, 197, 201, 203, 205, 213). Existing methods already call for drained or canned legumes; chose ready-cooked canned products rather than introducing dried-bean preparation or changing quantities.
+- Fresh SHA used; parsed pre-write comparison confirmed only intended ingredient value strings changed, 200 recipes and 200 unique IDs. Re-fetched main and verified exact committed content and count. Ingredient keys, numerical amounts, methods, photo fields and application files unchanged. No independent new food safety source retrieved this batch; existing kidney-bean warnings retained.
+- Remaining: verify quantity parser and shopping-list aggregation handle the added descriptors at 1/2/4/8 servings; browser, cooking, deployment and cache tests not performed. Audit other legumes, rice and earlier poultry/mince. No photo sourcing or edits.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
