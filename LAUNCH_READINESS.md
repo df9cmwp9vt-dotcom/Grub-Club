@@ -102,6 +102,11 @@ Evidence: inspected main index.html and app.js; four home journeys, estimated th
 - Fresh SHA used; parsed pre-write comparison confirmed only intended ingredient value strings changed, 200 recipes and 200 unique IDs. Re-fetched main and verified exact committed content and count. Ingredient keys, numerical amounts, methods, photo fields and application files unchanged. No independent new food safety source retrieved this batch; existing kidney-bean warnings retained.
 - Remaining: verify quantity parser and shopping-list aggregation handle the added descriptors at 1/2/4/8 servings; browser, cooking, deployment and cache tests not performed. Audit other legumes, rice and earlier poultry/mince. No photo sourcing or edits.
 
+## 14 December 2026 — recipe safety audit, batch 5
+- Recipe commit 42b42d93318e6cbcbcfdc51b7d1a5bc7ef176c76 adds leftover rice guidance to 24 further dishes (8, 16, 53, 55, 60, 67, 81, 87, 102, 106, 110, 141, 143, 144, 161, 164, 165, 166, 168, 170, 179, 187, 189, 200). Cool ideally within one hour, refrigerate, eat within 24 hours, reheat only once until steaming hot throughout. Reused FSA guidance verified in batch 3; no fresh external retrieval this batch. Excluded rice noodles from this rice-specific pass.
+- Fresh SHA used. Parsed before/after comparison checked every field against expected values: only notes changed, existing warnings retained, 200 recipes and 200 unique IDs. Re-fetched committed recipe source and confirmed exact content match. No image, method, ingredient, app or cache edits.
+- Remaining: review earlier poultry/mince, frozen vegetables, allergens and quantity scaling; verify notes visible in browser, cache refresh and actual cooking. No browser, deployment or physical cooking tests performed. Photo workstream untouched.
+
 ## Remaining checklist
 - [ ] Four-choice home screen implemented; mobile and functional browser verification pending; preserve all 200 recipes and pantry/planner/shopping/delivery.
 - [ ] Recipe safety, quantity and discovery audit; budget, quick, family and healthy categories.
