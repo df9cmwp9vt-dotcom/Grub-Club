@@ -284,7 +284,7 @@ const recipes = [
    "vegan"
   ],
   "ings": {
-   "kidney beans": "200 g",
+   "kidney beans": "200 g canned, drained",
    "tinned tomatoes": "200 g",
    "onion": "1 small",
    "rice": "75 g"
@@ -526,7 +526,7 @@ const recipes = [
   ],
   "ings": {
    "couscous": "80 g",
-   "chickpeas": "120 g",
+   "chickpeas": "120 g canned, drained",
    "sweetcorn": "70 g"
   },
   "basics": [
@@ -610,7 +610,7 @@ const recipes = [
    "vegan"
   ],
   "ings": {
-   "chickpeas": "200 g",
+   "chickpeas": "200 g canned, drained",
    "tinned tomatoes": "200 g",
    "onion": "1 small",
    "rice": "75 g",
@@ -770,7 +770,7 @@ const recipes = [
    "vegan"
   ],
   "ings": {
-   "chickpeas": "200 g",
+   "chickpeas": "200 g canned, drained",
    "curry powder": "1 tsp",
    "wraps": "1"
   },
@@ -5056,7 +5056,7 @@ const recipes = [
   "tags": [],
   "ings": {
    "cod fillet": "150 g",
-   "butter beans": "150 g drained",
+   "butter beans": "150 g canned, drained",
    "tinned tomatoes": "150 g",
    "garlic": "1 clove",
    "smoked paprika": "1/2 tsp",
@@ -5255,7 +5255,7 @@ const recipes = [
   ],
   "ings": {
     "pasta": "100 g",
-    "butter beans": "120 g",
+    "butter beans": "120 g canned, drained",
     "tinned tomatoes": "200 g",
     "garlic": "1 clove"
   },
@@ -5317,7 +5317,7 @@ const recipes = [
   ],
   "ings": {
     "carrot": "2",
-    "chickpeas": "150 g",
+    "chickpeas": "150 g canned, drained",
     "tinned tomatoes": "200 g",
     "couscous": "70 g",
     "ground cumin": "1 tsp",
@@ -5625,7 +5625,7 @@ const recipes = [
   "tags": [],
   "ings": {
     "tuna": "100 g",
-    "butter beans": "120 g",
+    "butter beans": "120 g canned, drained",
     "lemon": "1/2",
     "cucumber": "1/4",
     "red onion": "1/4"
@@ -5813,7 +5813,7 @@ const recipes = [
   ],
   "ings": {
     "potatoes": "250 g",
-    "chickpeas": "120 g",
+    "chickpeas": "120 g canned, drained",
     "lemon": "1/2",
     "dried oregano": "1 tsp"
   },
@@ -6111,7 +6111,7 @@ const recipes = [
     "vegan"
   ],
   "ings": {
-    "butter beans": "200 g",
+    "butter beans": "200 g canned, drained",
     "Dijon mustard": "1 tsp",
     "onion": "1/2",
     "bread": "2 slices"
@@ -6481,7 +6481,7 @@ const recipes = [
     "vegetarian"
   ],
   "ings": {
-    "chickpeas": "120 g",
+    "chickpeas": "120 g canned, drained",
     "eggs": "2",
     "tinned tomatoes": "200 g",
     "ground cumin": "1/2 tsp"
@@ -6598,7 +6598,7 @@ const recipes = [
     "vegan"
   ],
   "ings": {
-    "butter beans": "120 g",
+    "butter beans": "120 g canned, drained",
     "tinned tomatoes": "150 g",
     "bread": "2 slices",
     "garlic": "1 clove"
@@ -6807,7 +6807,7 @@ const recipes = [
     "vegan"
   ],
   "ings": {
-    "chickpeas": "150 g",
+    "chickpeas": "150 g canned, drained",
     "smoked paprika": "1/2 tsp",
     "ground cumin": "1/2 tsp"
   },
@@ -6929,7 +6929,7 @@ const recipes = [
   ],
   "ings": {
     "cauliflower": "180 g",
-    "chickpeas": "100 g",
+    "chickpeas": "100 g canned, drained",
     "wraps": "2",
     "curry powder": "1 tsp"
   },
@@ -6993,7 +6993,7 @@ const recipes = [
     "couscous": "75 g",
     "broccoli": "150 g",
     "lemon": "1/2",
-    "chickpeas": "80 g"
+    "chickpeas": "80 g canned, drained"
   },
   "basics": [
     "oil",
@@ -7051,7 +7051,7 @@ const recipes = [
     "vegetarian"
   ],
   "ings": {
-    "butter beans": "150 g",
+    "butter beans": "150 g canned, drained",
     "tinned tomatoes": "200 g",
     "feta": "40 g",
     "dried oregano": "1/2 tsp"
@@ -7290,7 +7290,7 @@ const recipes = [
   ],
   "ings": {
     "pepper": "2",
-    "butter beans": "150 g",
+    "butter beans": "150 g canned, drained",
     "garlic": "1 clove",
     "stock cube": "1/2"
   },
