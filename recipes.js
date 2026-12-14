@@ -820,7 +820,7 @@ const recipes = [
   "steps": [
    "Cut the chicken into small even pieces on a separate board; wash your hands and utensils thoroughly afterwards.",
    "Cook the pasta in boiling water according to the packet instructions.",
-   "Heat a little oil in a frying pan and cook the chicken until completely cooked through (75°C at its centre if using a food thermometer).",
+   "Heat a little oil in a frying pan and cook the chicken until completely cooked through (75°C at its centre for 30 seconds if using a food thermometer).",
    "Add tinned tomatoes and simmer for 5 minutes, then combine with drained pasta."
   ],
   "note": "Never wash raw chicken. Keep raw chicken separate from ready-to-eat food and ensure it is thoroughly cooked.",
@@ -860,7 +860,7 @@ const recipes = [
   "steps": [
    "Cook rice according to the packet instructions, using it freshly cooked for this recipe.",
    "Cut chicken into small pieces using a separate board and wash hands and utensils thoroughly.",
-   "Cook chicken in a hot pan with a little oil until completely cooked through (75°C at its centre if measured).",
+   "Cook chicken in a hot pan with a little oil until completely cooked through (75°C at its centre for 30 seconds if measured).",
    "Add frozen vegetables and cook until hot throughout. Add rice and soy sauce and stir-fry until steaming hot."
   ],
   "note": "Do not wash raw chicken. For leftover rice, divide into small portions and chill promptly (aim for within an hour). Use refrigerated rice within 24 hours; if reheating, do so once only and heat until piping hot throughout.",
@@ -900,7 +900,7 @@ const recipes = [
   "steps": [
    "Slice the onion. On a separate board, cut the chicken into small strips and wash hands and utensils thoroughly.",
    "Cook onion in a little oil for 3 minutes, then add chicken.",
-   "Cook until chicken is thoroughly cooked (75°C at its centre if measured).",
+   "Cook until chicken is thoroughly cooked (75°C at its centre for 30 seconds if measured).",
    "Place the chicken mixture in the wrap, add cheese, fold and warm briefly in the pan."
   ],
   "note": "Keep raw chicken away from salads and ready-to-eat foods; cook fully before serving.",
@@ -940,7 +940,7 @@ const recipes = [
    "Wash and cut potatoes into thin, even wedges. Toss with a little oil.",
    "Cut chicken into small even pieces using a separate board, then wash hands and utensils thoroughly.",
    "Arrange potatoes and chicken in a single layer in your air fryer, keeping raw chicken away from any food being eaten uncooked.",
-   "Cook at 190°C, turning and checking frequently, until potato is tender and chicken is thoroughly cooked (75°C at its centre). The exact time depends on your model and piece sizes."
+   "Cook at 190°C, turning and checking frequently, until potato is tender and chicken is thoroughly cooked (75°C at its centre for 30 seconds). The exact time depends on your model and piece sizes."
   ],
   "note": "Air fryer cooking times vary. Do not rely on colour alone to judge chicken doneness.",
   "video": {
@@ -978,7 +978,7 @@ const recipes = [
   ],
   "steps": [
    "Cut chicken into small pieces on a separate board and clean your hands and equipment.",
-   "Cook the chicken in a little oil until thoroughly cooked (75°C at its centre if measured).",
+   "Cook the chicken in a little oil until thoroughly cooked (75°C at its centre for 30 seconds if measured).",
    "Cook noodles according to the packet instructions.",
    "Add frozen vegetables to the chicken pan and cook until hot; toss through noodles and soy sauce."
   ],
@@ -1021,7 +1021,7 @@ const recipes = [
    "Chop onion and gently soften in a little oil.",
    "Cut chicken into small pieces on a separate board; wash your hands and tools afterwards.",
    "Add the chicken and cook through, then add drained canned kidney beans, tomatoes and a little chilli powder.",
-   "Simmer until piping hot throughout and chicken is completely cooked (75°C at its centre if using a thermometer)."
+   "Simmer until piping hot throughout and chicken is completely cooked (75°C at its centre for 30 seconds if using a thermometer)."
   ],
   "note": "Use ready-cooked canned kidney beans. Never use inadequately cooked dried kidney beans.",
   "video": {
@@ -1062,7 +1062,7 @@ const recipes = [
    "Prepare couscous according to its packet instructions using boiling water.",
    "Cook frozen peas until hot throughout.",
    "Cut chicken into small even pieces on a separate board and clean hands and tools.",
-   "Fry chicken in a little oil until completely cooked (75°C at its centre if measured), then combine with couscous and peas."
+   "Fry chicken in a little oil until completely cooked (75°C at its centre for 30 seconds if measured), then combine with couscous and peas."
   ],
   "note": "Chicken must be thoroughly cooked and kept separate from ready-to-eat ingredients until then.",
   "video": {
@@ -1099,7 +1099,7 @@ const recipes = [
   ],
   "steps": [
    "Cut chicken into thin small pieces on a separate board, then wash hands and equipment.",
-   "Cook chicken in a lightly oiled frying pan until thoroughly cooked (75°C at its centre if measured).",
+   "Cook chicken in a lightly oiled frying pan until thoroughly cooked (75°C at its centre for 30 seconds if measured).",
    "Put cooked chicken and cheese between the bread slices.",
    "Toast the sandwich in a clean pan over medium-low heat until golden and the cheese melts."
   ],
@@ -1140,7 +1140,7 @@ const recipes = [
   "steps": [
    "Cook noodles according to their packet instructions.",
    "Cut chicken on a separate board; wash hands and equipment afterwards.",
-   "Cook chicken in a hot pan with a little oil until thoroughly cooked (75°C at its centre if measured).",
+   "Cook chicken in a hot pan with a little oil until thoroughly cooked (75°C at its centre for 30 seconds if measured).",
    "Add beaten egg and stir until completely set, then mix through cooked noodles until hot."
   ],
   "note": "Check chicken and egg are fully cooked, and keep raw chicken from contaminating other ingredients.",
@@ -1180,7 +1180,7 @@ const recipes = [
   "steps": [
    "Cook rice according to packet directions.",
    "Cut chicken into small pieces on a separate board; wash hands and tools.",
-   "Fry chicken in a little oil until fully cooked (75°C at its centre if measured).",
+   "Fry chicken in a little oil until fully cooked (75°C at its centre for 30 seconds if measured).",
    "Stir in tomatoes, simmer for 5 minutes and serve over freshly cooked rice."
   ],
   "note": "Ensure chicken is fully cooked. For leftover rice, divide into small portions and chill promptly (aim for within an hour). Use refrigerated rice within 24 hours; if reheating, do so once only and heat until piping hot throughout.",
@@ -1219,7 +1219,7 @@ const recipes = [
   ],
   "steps": [
    "Prick the potato and microwave on a safe plate in short bursts, turning halfway, until tender throughout.",
-   "Cut chicken on a separate board, clean hands and equipment, and pan-fry in a little oil until fully cooked (75°C at its centre if measured).",
+   "Cut chicken on a separate board, clean hands and equipment, and pan-fry in a little oil until fully cooked (75°C at its centre for 30 seconds if measured).",
    "Split the hot potato, add cooked chicken and grated cheese and serve."
   ],
   "note": "Take care with hot potatoes, and never microwave foil. Do not undercook chicken.",
@@ -1258,7 +1258,7 @@ const recipes = [
   ],
   "steps": [
    "Cut chicken into bite-sized pieces using a separate board and wash hands and equipment.",
-   "Cook chicken in a little oil in a pan until thoroughly cooked (75°C at its centre if measured).",
+   "Cook chicken in a little oil in a pan until thoroughly cooked (75°C at its centre for 30 seconds if measured).",
    "Add drained canned chickpeas, tomatoes and curry powder.",
    "Simmer together for 10 minutes, stirring, until thoroughly hot."
   ],
@@ -3018,7 +3018,7 @@ const recipes = [
   "steps": [
    "Cook noodles as directed.",
    "Cut chicken on a separate board and clean hands and utensils.",
-   "Fry chicken until thoroughly cooked, ideally 75°C at its centre; add soy sauce and honey, then combine with noodles."
+   "Fry chicken until thoroughly cooked, ideally 75°C at its centre for 30 seconds; add soy sauce and honey, then combine with noodles."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
   "video": {
@@ -3056,7 +3056,7 @@ const recipes = [
   "steps": [
    "Chop chicken on a separate board, then thoroughly clean hands and tools.",
    "Dice carrot and potato; simmer in stock for 12 minutes.",
-   "Add small chicken pieces and continue cooking until vegetables are soft and chicken is fully cooked, ideally 75°C at its centre."
+   "Add small chicken pieces and continue cooking until vegetables are soft and chicken is fully cooked, ideally 75°C at its centre for 30 seconds."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
   "video": {
@@ -3094,7 +3094,7 @@ const recipes = [
   "steps": [
    "Cook pasta as directed.",
    "Chop chicken using a separate board, then clean hands and utensils.",
-   "Pan-fry chicken until fully cooked, ideally 75°C at its centre, and wilt spinach.",
+   "Pan-fry chicken until fully cooked, ideally 75°C at its centre for 30 seconds, and wilt spinach.",
    "Toss hot pasta with chicken, spinach and pesto."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
@@ -3131,7 +3131,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Cook sausages in a pan according to the packaging until thoroughly cooked.",
+   "Cook sausages in a pan according to the packaging until thoroughly cooked. Check the meat reaches 75°C at its centre for 30 seconds.",
    "Set aside, soften diced onion, then add beans and tomatoes.",
    "Slice cooked sausages and stir through; simmer until piping hot."
   ],
@@ -3170,7 +3170,7 @@ const recipes = [
   "basics": [],
   "steps": [
    "Cook rice following its packet.",
-   "Fry diced onion and beef mince, breaking it up until it is fully cooked.",
+   "Fry diced onion and beef mince, breaking it up until it is fully cooked. Check the meat reaches 75°C at its centre for 30 seconds.",
    "Add tomatoes and simmer for 10 minutes; serve over rice."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
@@ -3207,7 +3207,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Cook mince thoroughly in a hot pan, breaking up the pieces.",
+   "Cook mince thoroughly in a hot pan, breaking up the pieces. Check the meat reaches 75°C at its centre for 30 seconds.",
    "Add drained ready-cooked kidney beans and tomatoes; simmer until piping hot.",
    "Spoon into a warmed wrap and roll."
   ],
@@ -3483,7 +3483,7 @@ const recipes = [
    "Rinse the long-grain white rice and drain it. Chop the garlic. Dice the chicken into small even pieces on a separate board and wash your hands and utensils.",
    "Heat a little oil in a lidded saucepan. Brown the chicken for 4–5 minutes, then stir in the garlic and curry powder for 30 seconds.",
    "Stir in the rice and 150 ml water per serving, or the amount recommended on your rice packet. Bring to a simmer, cover and cook on low for 12–15 minutes.",
-   "Check the rice is tender and the chicken is steaming hot throughout, with no pink meat and clear juices. Add a splash of water and continue cooking if needed. Rest covered for 5 minutes, then fluff with a fork."
+   "Check the rice is tender and the chicken is steaming hot throughout, with no pink meat and clear juices. Add a splash of water and continue cooking if needed. Rest covered for 5 minutes, then fluff with a fork. Check the meat reaches 75°C at its centre for 30 seconds."
   ],
   "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "basics": [
@@ -3568,7 +3568,7 @@ const recipes = [
   "steps": [
    "Heat the oven to 200°C fan. Cut the potatoes into 2 cm chunks, toss in oil and roast on a shallow tray for 15 minutes.",
    "Slice the lemon and crush the garlic. Turn the potatoes, then tuck the boneless chicken, garlic and lemon between them.",
-   "Roast for 22–28 minutes or until the potatoes are tender and the chicken is steaming hot throughout with no pink meat and clear juices. Squeeze the roast lemon over the tray juices."
+   "Roast for 22–28 minutes or until the potatoes are tender and the chicken is steaming hot throughout with no pink meat and clear juices. Squeeze the roast lemon over the tray juices. Check the meat reaches 75°C at its centre for 30 seconds."
   ],
   "basics": [
    "oil"
@@ -3865,7 +3865,7 @@ const recipes = [
   "steps": [
    "Heat oven to 200°C fan. Cut potatoes into 2 cm pieces and toss with oil and paprika.",
    "Cut the onion and pepper into thick slices. Put the sausages, potatoes and vegetables in one layer on a tray.",
-   "Roast for 30–35 minutes, turning halfway. Continue if necessary until potatoes are tender and sausages are steaming hot throughout, with no pink meat."
+   "Roast for 30–35 minutes, turning halfway. Continue if necessary until potatoes are tender and sausages are steaming hot throughout, with no pink meat. Check the meat reaches 75°C at its centre for 30 seconds."
   ],
   "basics": [
    "oil"
@@ -4202,7 +4202,7 @@ const recipes = [
   "steps": [
    "Make 350 ml stock per serving to packet strength. Grate ginger into the stock and bring to a simmer.",
    "Thinly slice the chicken and add it to the simmering stock. Wash hands and utensils, then simmer for 8–10 minutes.",
-   "Add noodles and corn, following the noodle timing. Check the chicken is steaming hot throughout with no pink meat before serving."
+   "Add noodles and corn, following the noodle timing. Check the chicken is steaming hot throughout with no pink meat before serving. Check the meat reaches 75°C at its centre for 30 seconds."
   ],
   "basics": [],
   "video": {
@@ -4483,7 +4483,7 @@ const recipes = [
   "steps": [
    "Remove sausage skins and break the meat into small pieces. Brown in a deep pan for 6–8 minutes.",
    "Add orzo, tomatoes and 200 ml hot stock per person made to packet strength. Simmer for 10–14 minutes, stirring and adding water until the pasta is tender.",
-   "Fold in spinach and cook until wilted. Check sausage meat is cooked through and steaming hot."
+   "Fold in spinach and cook until wilted. Check sausage meat is cooked through and steaming hot. Check the meat reaches 75°C at its centre for 30 seconds."
   ],
   "basics": [
    "water"
@@ -4729,7 +4729,7 @@ const recipes = [
   "description": "Paprika chicken tucked into warm pitta with cucumber yoghurt.",
   "steps": [
    "Thinly slice chicken on a separate board. Toss with oil and paprika, then wash hands and utensils.",
-   "Fry in a hot pan for 7–10 minutes, turning, until steaming hot throughout with no pink meat and clear juices.",
+   "Fry in a hot pan for 7–10 minutes, turning, until steaming hot throughout with no pink meat and clear juices. Check the meat reaches 75°C at its centre for 30 seconds.",
    "Dice cucumber and mix with yoghurt. Warm the pitta briefly in a clean dry pan, split and fill."
   ],
   "basics": [
@@ -5113,7 +5113,7 @@ const recipes = [
   "steps": [
    "Start the rice following its packet timings. Split the leek lengthways, rinse and thinly slice. On a separate board cut boneless chicken into roughly 3 cm pieces. Clean the board and wash your hands.",
    "Heat oil in a frying pan. Brown the chicken on two sides and lift to a plate. Turn the heat down, add the leek and soften for 4–5 minutes, scraping up the browned bits with a splash of water.",
-   "Return the chicken and its juices. Add the mustard, tarragon and enough water to come part-way up the chicken. Cover and simmer gently until cooked through and steaming hot throughout, about 10–15 minutes.",
+   "Return the chicken and its juices. Add the mustard, tarragon and enough water to come part-way up the chicken. Cover and simmer gently until cooked through and steaming hot throughout, about 10–15 minutes. Check the meat reaches 75°C at its centre for 30 seconds.",
    "Lift the lid and let the liquid reduce until there is just a spoonful or two per serving. Lower the heat, fold in the crème fraîche and spoon the sauce and chicken over the rice."
   ],
   "note": "Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
