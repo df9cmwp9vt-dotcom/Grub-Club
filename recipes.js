@@ -102,7 +102,7 @@ const recipes = [
   ],
   "steps": [
    "Cook rice following the packet instructions, or use freshly cooked rice.",
-   "Heat frozen vegetables thoroughly in a frying pan with a little oil.",
+   "Heat frozen vegetables thoroughly in a frying pan with a little oil. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving.",
    "Push vegetables to one side, add beaten eggs and stir until fully set.",
    "Add rice and soy sauce; stir until everything is steaming hot."
   ],
@@ -216,7 +216,7 @@ const recipes = [
   "basics": [],
   "steps": [
    "Cook pasta in boiling water following the packet instructions.",
-   "Add frozen peas for the final few minutes, ensuring they are fully cooked.",
+   "Add frozen peas for the final few minutes, ensuring they are fully cooked. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving.",
    "Drain, then stir in pesto off the heat."
   ],
   "note": "Check pesto labels: some contain animal rennet or nuts.",
@@ -861,7 +861,7 @@ const recipes = [
    "Cook rice according to the packet instructions, using it freshly cooked for this recipe.",
    "Cut chicken into small pieces using a separate board and wash hands and utensils thoroughly.",
    "Cook chicken in a hot pan with a little oil until completely cooked through (75°C at its centre for 30 seconds if measured).",
-   "Add frozen vegetables and cook until hot throughout. Add rice and soy sauce and stir-fry until steaming hot."
+   "Add frozen vegetables and cook until hot throughout. Add rice and soy sauce and stir-fry until steaming hot. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving."
   ],
   "note": "Do not wash raw chicken. For leftover rice, divide into small portions and chill promptly (aim for within an hour). Use refrigerated rice within 24 hours; if reheating, do so once only and heat until piping hot throughout.",
   "video": {
@@ -980,7 +980,7 @@ const recipes = [
    "Cut chicken into small pieces on a separate board and clean your hands and equipment.",
    "Cook the chicken in a little oil until thoroughly cooked (75°C at its centre for 30 seconds if measured).",
    "Cook noodles according to the packet instructions.",
-   "Add frozen vegetables to the chicken pan and cook until hot; toss through noodles and soy sauce."
+   "Add frozen vegetables to the chicken pan and cook until hot; toss through noodles and soy sauce. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving."
   ],
   "note": "Avoid cross-contamination from raw chicken and cook it all the way through.",
   "video": {
@@ -1060,7 +1060,7 @@ const recipes = [
   ],
   "steps": [
    "Prepare couscous according to its packet instructions using boiling water.",
-   "Cook frozen peas until hot throughout.",
+   "Cook frozen peas until hot throughout. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving.",
    "Cut chicken into small even pieces on a separate board and clean hands and tools.",
    "Fry chicken in a little oil until completely cooked (75°C at its centre for 30 seconds if measured), then combine with couscous and peas."
   ],
@@ -2070,7 +2070,7 @@ const recipes = [
   "basics": [],
   "steps": [
    "Cook rice freshly according to packet directions.",
-   "Fry sliced mushrooms until soft and cook peas thoroughly.",
+   "Fry sliced mushrooms until soft and cook peas thoroughly. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving.",
    "Combine with rice and soy sauce until steaming hot."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
@@ -2356,7 +2356,7 @@ const recipes = [
   "steps": [
    "Cook rice according to the packet.",
    "Drain and cube tofu; pan-fry until golden.",
-   "Cook frozen veg thoroughly and combine with rice, tofu and soy sauce."
+   "Cook frozen veg thoroughly and combine with rice, tofu and soy sauce. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices. Cool leftover rice dishes quickly, ideally within 1 hour, refrigerate and eat within 24 hours. If reheating, do so only once and until steaming hot throughout.",
   "video": {
@@ -2515,7 +2515,7 @@ const recipes = [
   "basics": [],
   "steps": [
    "Cook noodles in a large microwave-safe bowl according to packet directions.",
-   "Cook peas separately until fully heated.",
+   "Cook peas separately until fully heated. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving.",
    "Drain most of the noodle water and mix in peas and cheese until melted."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
@@ -2867,7 +2867,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Cook pasta according to packet directions, adding peas near the end until cooked.",
+   "Cook pasta according to packet directions, adding peas near the end until cooked. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving.",
    "Cook salmon separately until opaque and it flakes easily, or reaches 63°C at the thickest point.",
    "Remove any bones and mix with pasta and cream cheese."
   ],
@@ -5738,7 +5738,7 @@ const recipes = [
   "steps": [
     "Dice potatoes and simmer in water until nearly tender.",
     "Drain, add tomatoes and curry powder and simmer 8 minutes.",
-    "Add peas and cook until piping hot and potatoes are soft."
+    "Add peas and cook until piping hot and potatoes are soft. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving."
   ],
   "dinner": true
 },
@@ -6447,7 +6447,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Rinse and cook quinoa as directed; cook peas thoroughly.",
+    "Rinse and cook quinoa as directed; cook peas thoroughly. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving.",
     "Dice chicken on a separate board, then wash hands and utensils. Fry until the centre reaches 75°C for 30 seconds.",
     "Toss quinoa and peas with lemon juice and chicken."
   ],
@@ -6774,7 +6774,7 @@ const recipes = [
   "steps": [
     "Soften chopped onion in oil.",
     "Add diced potatoes, vegan stock made with 400 ml water per serving; simmer until tender.",
-    "Add peas, cook thoroughly and mash to desired texture."
+    "Add peas, cook thoroughly and mash to desired texture. Follow the frozen vegetable packet's cooking instructions; cook thoroughly before serving."
   ],
   "dinner": true
 },
