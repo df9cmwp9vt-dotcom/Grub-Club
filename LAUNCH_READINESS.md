@@ -233,3 +233,8 @@ Domain and hosting registration, business/legal review, advertising/affiliate/pa
 ## 15 December 2026 — staged dietary guidance parity
 - Generator commit 624001d9b2d8a1b84faa4116535c08b93e482dae adds vegetarian-labelled cheese without animal rennet, stock and sauces, and vegan-labelled stock, sauces, bread, pasta, noodles and optional topping guidance to staged pages. Source checked today: https://vegsoc.org/news/vegetarian-cheese/ and https://vegetarianforlife.org.uk/best-practice/ . Shared conditional guidance chosen rather than altering recipe classifications.
 - Fresh SHA and unique replacement anchor used; exact committed content match: true. Parsed current recipe source: 200 recipes and unique IDs. No app, recipe, photo or cache changes. Generator execution, browser and deployment tests not performed; pages remain unpublished. Next: generated output regression, mobile Family sharing and secure backend/commercial gates.
+
+
+## 15 December 2026 — staged dietary guidance regression
+- Executed the actual exported generator function in a JavaScript isolate (generator blob c99831d71b4999b8435dd57fc485a5bcae51338d; recipe blob a59d5c9d391f5dcaba6772c73af34efc504b2d26). Generated 202 in-memory outputs using reserved example.invalid base; 200 unique recipe IDs. All 1,200 checks passed: vegetarian rennet guidance, vegan product guidance, optional toppings, cross-contamination warning, interactive link and canonical URL on every recipe page.
+- Kept outputs unpublished pending domain and image clearance. No app, recipe, photo or cache edits; no filesystem CLI, browser, deployment or device tests. Next: Family sharing regression and secure backend design implementation; commercial approvals remain outstanding.
