@@ -1,0 +1,25 @@
+name: Family database permission tests
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'backend-draft/**'
+      - '.github/workflows/family-db-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  disposable-db:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: supabase/setup-cli@v3.0.1
+        with:
+          version: 2.84.2
+      - name: Validate shell syntax
+        run: bash -n backend-draft/run-local-tests.sh
+      - name: Run isolated database tests
+        run: bash backend-draft/run-local-tests.sh
