@@ -247,3 +247,22 @@ Domain and hosting registration, business/legal review, advertising/affiliate/pa
 ## 15 December 2026 — Family sharing handler fallback tests
 - Executed actual Family send/copy handler from app blob 55a6232c94b2811c87b72adcfe5b9eb5d045c1a9 with mocked navigator, clipboard, prompt and notification functions. Seven scenarios passed: native share success, cancellation (no fallback), native rejection with clipboard success, native API absent, explicit copy bypassing native share, clipboard rejection with prompt, and both APIs absent with prompt. Exact multiline message preserved in every invoked transport.
 - Mocked API tests only; real browser permissions, mobile share sheet, email/WhatsApp delivery, deployment and offline behaviour remain unverified. No application, recipe, photo or cache edits. Next: device beta and secure backend implementation; commercial approvals remain outstanding.
+
+## 17 December 2026 — Family privacy release acceptance matrix
+Current ICO design-by-default guidance, updated 5 February 2026, explicitly addresses the children's higher protection matters duty introduced by the Data (Use and Access) Act 2025. Checked 17 December: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/data-protection-by-design-and-by-default/ and https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/code-standards/ . This supplements the 15 December DPIA starter; not legal approval.
+
+Proposed acceptance criteria for a future linked-account beta (all NOT RUN):
+| ID | Scenario | Required outcome |
+|---|---|---|
+| FP01 | New student account | No parent access or discoverable profile by default |
+| FP02 | Invite recipient sees invitation | Only minimum identity information; no plan or grocery content before acceptance |
+| FP03 | Student grants grocery-only scope | Parent cannot read private meal plans, pantry or other students |
+| FP04 | Student revokes permission while parent session is active | Subsequent server reads and writes denied; cached shared views cleared on refresh |
+| FP05 | Parent links two students | Separate grants and requests; no cross-student data leakage |
+| FP06 | Account deletion or access request | Documented export/deletion workflow, retention exceptions and backup expiry |
+| FP07 | Under-18 likely-access assessment | Document evidence, age-appropriate design decision and DPIA before beta; do not assume all students are adults |
+| FP08 | Advertising or analytics proposed | No activation until age/privacy assessment, lawful basis and applicable consent controls approved |
+| FP09 | Parent approves grocery request | No payment, address or card data collected by Quick Plates; retailer handles checkout |
+| FP10 | User shares a list outside app | Clear warning that recipient may retain or forward it; unlinking cannot recall exported copies |
+
+Recommended design decision: apply high-privacy defaults to all ages initially; no behavioural profiling or parental monitoring of private activity. Assess necessity and proportionality of each proposed data field before implementing it. Owner/legal review of age scope, DPIA, controller identity, retention and provider contracts remains required. Static main root inspected; no backend directory present at root. No code, recipe, photo or cache edits; no tests executed. Next: implement isolated backend schema and negative authorisation tests, then run in an approved test environment. No provider account or commercial commitment made.
