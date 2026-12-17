@@ -243,4 +243,4 @@ const initialId=Number(new URLSearchParams(location.search).get('recipe'));if(by
 
 if(typeof navigator!=='undefined'&&'serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
 
-document.addEventListener("error",event=>{const image=event.target;if(image.tagName==="IMG"&&(image.getAttribute("src")?.startsWith("images/")||image.getAttribute("src")?.startsWith("https://thumb.wikimedia.org/"))){image.src="icon.svg";image.classList.add("image-offline");image.alt="Quick Plates recipe";}},true);
+document.addEventListener("error",event=>{const image=event.target;if(image.tagName==="IMG"&&(image.getAttribute("src")?.startsWith("images/")||(image.getAttribute("src")?.startsWith("https://thumb.wikimedia.org/")||image.getAttribute("src")?.startsWith("https://upload.wikimedia.org/")))){image.src="icon.svg";image.classList.add("image-offline");image.alt="Quick Plates recipe";}},true);
