@@ -26,4 +26,14 @@ mkdir -p supabase/migrations supabase/tests
 cp "$root/001_family_links.sql" supabase/migrations/20261217000100_family_links.sql
 cp "$root/001_family_links_test.sql" supabase/tests/001_family_links_test.sql
 supabase start
+echo "Phase 1: baseline link permissions"
+supabase test db
+# Baseline tests intentionally allow direct deletion; do not run them against 003.
+rm -- supabase/tests/001_family_links_test.sql
+cp "$root/002_family_invitations.sql" supabase/migrations/20261218000200_family_invitations.sql
+cp "$root/003_family_revocation.sql" supabase/migrations/20261218000300_family_revocation.sql
+cp "$root/003_family_revocation_test.sql" supabase/tests/003_family_revocation_test.sql
+echo "Phase 2: upgraded revocation permissions"
+# Reset only the disposable local stack, never a linked database.
+supabase db reset --local --no-seed
 supabase test db
