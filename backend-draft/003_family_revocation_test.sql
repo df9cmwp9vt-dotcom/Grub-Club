@@ -5,7 +5,8 @@ set local search_path = public, extensions;
 select plan(12);
 insert into auth.users(id,email) values ('00000000-0000-4000-8000-000000000001','rev-a@example.invalid'),('00000000-0000-4000-8000-000000000002','rev-b@example.invalid'),('00000000-0000-4000-8000-000000000003','rev-c@example.invalid');
 insert into public.family_links(student_id,parent_id,share_groceries,share_plans) values ('00000000-0000-4000-8000-000000000001','00000000-0000-4000-8000-000000000002',true,false),('00000000-0000-4000-8000-000000000003','00000000-0000-4000-8000-000000000002',true,false);
-insert into qp_family_private.invitations(token_digest,student_id,recipient_id,share_groceries,share_plans) values (decode(repeat('01',32),'hex'),'00000000-0000-4000-8000-000000000001','00000000-0000-4000-8000-000000000002',true,false),(decode(repeat('02',32),'hex'),'00000000-0000-4000-8000-000000000003','00000000-0000-4000-8000-000000000002',true,false);
+-- Use one stable statement time for both expiry bounds; independent volatile defaults can differ.
+insert into qp_family_private.invitations(token_digest,student_id,recipient_id,share_groceries,share_plans,created_at,expires_at) values (decode(repeat('01',32),'hex'),'00000000-0000-4000-8000-000000000001','00000000-0000-4000-8000-000000000002',true,false,statement_timestamp(),statement_timestamp()+interval '24 hours'),(decode(repeat('02',32),'hex'),'00000000-0000-4000-8000-000000000003','00000000-0000-4000-8000-000000000002',true,false,statement_timestamp(),statement_timestamp()+interval '24 hours');
 select ok(not has_table_privilege('authenticated','public.family_links','DELETE'),'direct delete denied');
 select ok(not has_function_privilege('anon','public.revoke_family_link(uuid,uuid)','EXECUTE'),'anonymous RPC denied');
 select ok(has_function_privilege('authenticated','public.revoke_family_link(uuid,uuid)','EXECUTE'),'authenticated RPC granted');
