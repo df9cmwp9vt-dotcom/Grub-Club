@@ -46,3 +46,10 @@ cp "$root/005_family_invitation_test.sql" supabase/tests/005_family_invitation_t
 echo "Phase 3: invitation permissions and lifecycle"
 supabase db reset --local --no-seed
 supabase test db
+
+# Phase 4: timestamp defaults removed; rerun invitation lifecycle plus new checks.
+cp "$root/006_family_invitation_timestamps.sql" supabase/migrations/20261219000600_family_invitation_timestamps.sql
+cp "$root/006_family_invitation_timestamps_test.sql" supabase/tests/006_family_invitation_timestamps_test.sql
+echo "Phase 4: explicit invitation timestamps"
+supabase db reset --local --no-seed
+supabase test db
