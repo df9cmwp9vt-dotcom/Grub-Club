@@ -1,0 +1,66 @@
+"""Draft standalone concurrency test. Run only inside disposable local DB container.
+Requires psycopg 3 and an explicitly supplied local DSN. Never use hosted data.
+"""
+import os
+import time
+from concurrent.futures import ThreadPoolExecutor
+import psycopg
+
+dsn = os.environ["QP_DISPOSABLE_DSN"]
+student = "00000000-0000-4000-8000-000000000091"
+parent = "00000000-0000-4000-8000-000000000092"
+digest = bytes.fromhex("91" * 32)
+redeem = "select qp_family_private.redeem_invitation(%s,%s)"
+
+def check(condition, message):
+    if not condition:
+        raise AssertionError(message)
+
+def connect():
+    return psycopg.connect(dsn, connect_timeout=5,
+        options="-c statement_timeout=15000 -c lock_timeout=10000 -c idle_in_transaction_session_timeout=20000")
+
+def main():
+    check(os.environ.get("QP_DISPOSABLE_CONFIRM") == "yes", "Disposable database confirmation required")
+    with connect() as admin:
+        host = admin.info.host
+        check(host in ("localhost", "127.0.0.1", "::1") or host.startswith("/"), "Local database only")
+        admin.execute("insert into auth.users(id,email) values (%s,%s),(%s,%s)",
+                      (student,"race-student@example.invalid",parent,"race-parent@example.invalid"))
+        admin.execute("set local role service_role")
+        check(admin.execute("select qp_family_private.issue_invitation(%s,%s,%s,true,false)",
+                            (digest,student,parent)).fetchone()[0], "fixture issue")
+    try:
+        with connect() as a, connect() as b, connect() as observer:
+            a.execute("set local role service_role")
+            b.execute("set local role service_role")
+            a_pid, b_pid = a.info.backend_pid, b.info.backend_pid
+            check(a.execute(redeem,(digest,parent)).fetchone()[0], "first redemption")
+            with ThreadPoolExecutor(max_workers=1) as pool:
+                future = pool.submit(lambda: b.execute(redeem,(digest,parent)).fetchone()[0])
+                try:
+                    deadline = time.monotonic() + 5
+                    blocked = False
+                    while time.monotonic() < deadline and not future.done():
+                        if observer.execute("select %s = any(pg_blocking_pids(%s))",
+                                            (a_pid,b_pid)).fetchone()[0]:
+                            blocked = True
+                            break
+                        time.sleep(0.1)
+                    check(blocked, "second redemption must demonstrably wait for first")
+                    a.commit()
+                    check(future.result(timeout=12) is False, "second redemption rejected")
+                    b.commit()
+                finally:
+                    a.rollback()
+            check(observer.execute("select count(*) from public.family_links where student_id=%s and parent_id=%s and share_groceries and not share_plans",
+                                   (student,parent)).fetchone()[0] == 1, "one exact-scope link")
+            check(observer.execute("select count(*) from qp_family_private.invitations where token_digest=%s and consumed_at is not null and cancelled_at is null",
+                                   (digest,)).fetchone()[0] == 1, "token consumed once")
+        print("PASS: duplicate redemption overlap and final state")
+    finally:
+        with connect() as admin:
+            admin.execute("delete from auth.users where id in (%s,%s)",(student,parent))
+
+if __name__ == "__main__":
+    main()
