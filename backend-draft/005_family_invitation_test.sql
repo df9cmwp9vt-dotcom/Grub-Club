@@ -27,7 +27,7 @@ select ok(not qp_family_private.redeem_invitation(decode(repeat('02',32),'hex'),
 select ok(not qp_family_private.issue_invitation(decode(repeat('03',32),'hex'),'00000000-0000-4000-8000-000000000001','00000000-0000-4000-8000-000000000002',true,true),'scope expansion denied');
 select ok((select share_groceries and not share_plans from public.family_links where student_id='00000000-0000-4000-8000-000000000001' and parent_id='00000000-0000-4000-8000-000000000002'),'exact scopes retained');
 select ok(qp_family_private.issue_invitation(decode(repeat('04',32),'hex'),'00000000-0000-4000-8000-000000000003','00000000-0000-4000-8000-000000000002',true,false),'second student can invite');
-update qp_family_private.invitations set created_at=clock_timestamp()-interval '25 hours', expires_at=clock_timestamp()-interval '1 hour' where token_digest=decode(repeat('04',32),'hex');
+update qp_family_private.invitations set created_at=statement_timestamp()-interval '25 hours', expires_at=statement_timestamp()-interval '1 hour' where token_digest=decode(repeat('04',32),'hex');
 select ok(not qp_family_private.redeem_invitation(decode(repeat('04',32),'hex'),'00000000-0000-4000-8000-000000000002'),'expired token denied');
 select is((select count(*) from public.family_links where student_id='00000000-0000-4000-8000-000000000003'),0::bigint,'expired token creates no link');
 select * from finish();
