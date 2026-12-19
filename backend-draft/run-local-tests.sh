@@ -37,3 +37,12 @@ echo "Phase 2: upgraded revocation permissions"
 # Reset only the disposable local stack, never a linked database.
 supabase db reset --local --no-seed
 supabase test db
+
+# Phase 3: invitation issuance and redemption, isolated from previous fixtures.
+cp "$root/004_family_redemption.sql" supabase/migrations/20261219000400_family_redemption.sql
+cp "$root/005_family_issuance.sql" supabase/migrations/20261219000500_family_issuance.sql
+rm -- supabase/tests/003_family_revocation_test.sql
+cp "$root/005_family_invitation_test.sql" supabase/tests/005_family_invitation_test.sql
+echo "Phase 3: invitation permissions and lifecycle"
+supabase db reset --local --no-seed
+supabase test db
