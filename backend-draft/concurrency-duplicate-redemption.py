@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 import psycopg
 
 dsn = os.environ["QP_DISPOSABLE_DSN"]
+marker = os.environ["QP_DISPOSABLE_MARKER"]
 student = "00000000-0000-4000-8000-000000000091"
 parent = "00000000-0000-4000-8000-000000000092"
 digest = bytes.fromhex("91" * 32)
@@ -25,6 +26,7 @@ def main():
     with connect() as admin:
         host = admin.info.host
         check(host in ("localhost", "127.0.0.1", "::1") or host.startswith("/"), "Local database only")
+        check(admin.execute("select current_setting('qp.disposable_marker', true)").fetchone()[0] == marker and len(marker) >= 32, "Disposable stack marker mismatch")
         admin.execute("insert into auth.users(id,email) values (%s,%s),(%s,%s)",
                       (student,"race-student@example.invalid",parent,"race-parent@example.invalid"))
         admin.execute("set local role service_role")
