@@ -64,7 +64,7 @@ docker inspect --type container "$container" >/dev/null
 port="$(docker port "$container" 5432/tcp | awk -F: '$1=="127.0.0.1" || $1=="0.0.0.0" {print $NF; exit}')"
 [[ "$port" =~ ^[0-9]+$ ]]
 marker="$(python3 -c 'import secrets; print(secrets.token_hex(32))')"
-docker exec "$container" psql -U postgres -d postgres -v ON_ERROR_STOP=1 -c "ALTER DATABASE postgres SET qp.disposable_marker = '$marker'" >/dev/null
+docker exec "$container" psql -U supabase_admin -d postgres -v ON_ERROR_STOP=1 -c "ALTER DATABASE postgres SET qp.disposable_marker = '$marker'" >/dev/null
 python3 -m venv "$work/concurrency-venv"
 "$work/concurrency-venv/bin/python" -m pip install 'psycopg[binary]>=3.2,<4'
 QP_DISPOSABLE_CONFIRM=yes QP_DISPOSABLE_MARKER="$marker" QP_DISPOSABLE_DSN="postgresql://postgres:postgres@127.0.0.1:$port/postgres" "$work/concurrency-venv/bin/python" "$root/concurrency-duplicate-redemption.py"
