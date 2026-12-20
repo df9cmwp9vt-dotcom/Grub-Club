@@ -64,5 +64,48 @@ def main():
         with connect() as admin:
             admin.execute("delete from auth.users where id in (%s,%s)",(student,parent))
 
+
+def revoke_first():
+    # Separate fixture from the duplicate-redemption case.
+    with connect() as admin:
+        check(admin.execute("select current_setting('qp.disposable_marker', true)").fetchone()[0] == marker, "marker mismatch")
+        admin.execute("insert into auth.users(id,email) values (%s,%s),(%s,%s)",
+                      (student,"race-student@example.invalid",parent,"race-parent@example.invalid"))
+        admin.execute("set local role service_role")
+        check(admin.execute("select qp_family_private.issue_invitation(%s,%s,%s,true,false)",
+                            (digest,student,parent)).fetchone()[0], "fixture issue")
+    try:
+        with connect() as a, connect() as b, connect() as observer:
+            a.execute("set local role authenticated")
+            a.execute("select set_config('request.jwt.claim.sub',%s,true)", (student,))
+            b.execute("set local role service_role")
+            a.execute("select public.revoke_family_link(%s,%s)", (student,parent))
+            with ThreadPoolExecutor(max_workers=1) as pool:
+                future = pool.submit(lambda: b.execute(redeem,(digest,parent)).fetchone()[0])
+                try:
+                    deadline = time.monotonic() + 5
+                    blocked = False
+                    while time.monotonic() < deadline and not future.done():
+                        if observer.execute("select %s = any(pg_blocking_pids(%s))",
+                                            (a.info.backend_pid,b.info.backend_pid)).fetchone()[0]:
+                            blocked = True
+                            break
+                        time.sleep(0.1)
+                    check(blocked, "redemption must wait for revocation")
+                    a.commit()
+                    check(future.result(timeout=12) is False, "cancelled invitation rejected")
+                    b.commit()
+                finally:
+                    a.rollback()
+            check(observer.execute("select count(*) from public.family_links where student_id=%s and parent_id=%s",
+                                   (student,parent)).fetchone()[0] == 0, "no restored link")
+            check(observer.execute("select count(*) from qp_family_private.invitations where token_digest=%s and cancelled_at is not null and consumed_at is null",
+                                   (digest,)).fetchone()[0] == 1, "token cancelled, not consumed")
+        print("PASS: revoke-first overlap and final state")
+    finally:
+        with connect() as admin:
+            admin.execute("delete from auth.users where id in (%s,%s)",(student,parent))
+
 if __name__ == "__main__":
     main()
+    revoke_first()
