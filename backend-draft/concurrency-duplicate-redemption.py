@@ -229,9 +229,45 @@ def replacement_first():
         with connect() as admin:
             admin.execute("delete from auth.users where id in (%s,%s)",(student,parent))
 
+
+def independent_students():
+    other = "00000000-0000-4000-8000-000000000093"
+    other_digest = bytes.fromhex("94" * 32)
+    with connect() as admin:
+        check(admin.execute("select current_setting('qp.disposable_marker', true)").fetchone()[0] == marker, "marker mismatch")
+        admin.execute("insert into auth.users(id,email) values (%s,%s),(%s,%s),(%s,%s)",
+                      (student,"race-student@example.invalid",parent,"race-parent@example.invalid",other,"race-other@example.invalid"))
+        admin.execute("set local role service_role")
+        for token, who, groceries, plans in ((digest,student,True,False),(other_digest,other,False,True)):
+            check(admin.execute("select qp_family_private.issue_invitation(%s,%s,%s,%s,%s)",
+                                (token,who,parent,groceries,plans)).fetchone()[0], "fixture issue")
+    try:
+        with connect() as a, connect() as b, connect() as observer:
+            a.execute("set local role service_role")
+            b.execute("set local role service_role")
+            b.execute("set local lock_timeout = '2s'")
+            check(a.execute(redeem,(digest,parent)).fetchone()[0], "first student redemption")
+            # A remains uncommitted throughout B's redemption and commit.
+            check(b.execute(redeem,(other_digest,parent)).fetchone()[0], "independent student redemption")
+            b.commit()
+            check(observer.execute("select count(*) from public.family_links where parent_id=%s and student_id=%s and share_plans and not share_groceries",
+                                   (parent,other)).fetchone()[0] == 1, "second student exact scope visible")
+            check(observer.execute("select count(*) from public.family_links where parent_id=%s and student_id=%s",
+                                   (parent,student)).fetchone()[0] == 0, "first transaction still uncommitted")
+            a.commit()
+            check(observer.execute("select count(*) from public.family_links where parent_id=%s and student_id=%s and share_groceries and not share_plans",
+                                   (parent,student)).fetchone()[0] == 1, "first student exact scope visible")
+            check(observer.execute("select count(*) from public.family_links where parent_id=%s",
+                                   (parent,)).fetchone()[0] == 2, "exactly two links")
+        print("PASS: independent students sharing one parent")
+    finally:
+        with connect() as admin:
+            admin.execute("delete from auth.users where id in (%s,%s,%s)",(student,parent,other))
+
 if __name__ == "__main__":
     main()
     revoke_first()
     redeem_first()
     rollback_first()
     replacement_first()
+    independent_students()
