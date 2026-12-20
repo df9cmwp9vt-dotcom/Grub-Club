@@ -147,7 +147,48 @@ def redeem_first():
         with connect() as admin:
             admin.execute("delete from auth.users where id in (%s,%s)",(student,parent))
 
+def rollback_first():
+    # Separate fixture from the duplicate-redemption case.
+    with connect() as admin:
+        check(admin.execute("select current_setting('qp.disposable_marker', true)").fetchone()[0] == marker, "marker mismatch")
+        admin.execute("insert into auth.users(id,email) values (%s,%s),(%s,%s)",
+                      (student,"race-student@example.invalid",parent,"race-parent@example.invalid"))
+        admin.execute("set local role service_role")
+        check(admin.execute("select qp_family_private.issue_invitation(%s,%s,%s,true,false)",
+                            (digest,student,parent)).fetchone()[0], "fixture issue")
+    try:
+        with connect() as a, connect() as b, connect() as observer:
+            a.execute("set local role service_role")
+            b.execute("set local role service_role")
+            check(a.execute(redeem,(digest,parent)).fetchone()[0], "first redemption")
+            with ThreadPoolExecutor(max_workers=1) as pool:
+                future = pool.submit(lambda: b.execute(redeem,(digest,parent)).fetchone()[0])
+                try:
+                    deadline = time.monotonic() + 5
+                    blocked = False
+                    while time.monotonic() < deadline and not future.done():
+                        if observer.execute("select %s = any(pg_blocking_pids(%s))",
+                                            (a.info.backend_pid,b.info.backend_pid)).fetchone()[0]:
+                            blocked = True
+                            break
+                        time.sleep(0.1)
+                    check(blocked, "second redemption must wait for uncommitted redemption")
+                    a.rollback()
+                    check(future.result(timeout=12) is True, "redemption succeeds after rollback")
+                    b.commit()
+                finally:
+                    a.rollback()
+            check(observer.execute("select count(*) from public.family_links where student_id=%s and parent_id=%s and share_groceries and not share_plans",
+                                   (student,parent)).fetchone()[0] == 1, "one exact-scope link after rollback")
+            check(observer.execute("select count(*) from qp_family_private.invitations where token_digest=%s and consumed_at is not null and cancelled_at is null",
+                                   (digest,)).fetchone()[0] == 1, "token consumed by committed redemption")
+        print("PASS: rollback-first overlap and final state")
+    finally:
+        with connect() as admin:
+            admin.execute("delete from auth.users where id in (%s,%s)",(student,parent))
+
 if __name__ == "__main__":
     main()
     revoke_first()
     redeem_first()
+    rollback_first()
