@@ -21,7 +21,7 @@ jobs:
           node-version: '22'
           package-manager-cache: false
       - name: Run offline authentication regression
-        run: node --test backend-draft/verified-actor.test.mjs
+        run: node --test backend-draft/verified-actor.test.mjs backend-draft/local-auth-adapter.test.mjs
   disposable-db:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
