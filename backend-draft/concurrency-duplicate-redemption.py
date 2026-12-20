@@ -224,6 +224,18 @@ def replacement_first():
             check(observer.execute("select count(*) from qp_family_private.invitations where token_digest=%s and consumed_at is null and cancelled_at is not null",
                                    (digest,)).fetchone()[0] == 1, "old token cancelled")
             check(observer.execute("select count(*) from qp_family_private.invitations where token_digest=%s and consumed_at is null and cancelled_at is null", (replacement,)).fetchone()[0] == 1, "replacement remains pending")
+            with connect() as replacement_session:
+                replacement_session.execute("set local role service_role")
+                check(replacement_session.execute(redeem,(replacement,parent)).fetchone()[0] is True,
+                      "replacement redemption succeeds")
+            check(observer.execute("select count(*) from public.family_links where student_id=%s and parent_id=%s and share_plans and not share_groceries",
+                                   (student,parent)).fetchone()[0] == 1, "replacement grants only new scopes")
+            check(observer.execute("select count(*) from public.family_links where student_id=%s and parent_id=%s",
+                                   (student,parent)).fetchone()[0] == 1, "exactly one replacement link")
+            check(observer.execute("select count(*) from qp_family_private.invitations where token_digest=%s and consumed_at is not null and cancelled_at is null",
+                                   (replacement,)).fetchone()[0] == 1, "replacement consumed")
+            check(observer.execute("select count(*) from qp_family_private.invitations where token_digest=%s and consumed_at is null and cancelled_at is not null",
+                                   (digest,)).fetchone()[0] == 1, "old token remains cancelled")
         print("PASS: replacement-first overlap and final state")
     finally:
         with connect() as admin:
