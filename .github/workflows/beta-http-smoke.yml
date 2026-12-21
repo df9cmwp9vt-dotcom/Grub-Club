@@ -1,0 +1,37 @@
+name: Beta HTTP smoke probe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/beta-http-smoke.yml'
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check published HTML and core assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://df9cmwp9vt-dotcom.github.io/Grub-Club/
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          probe() {
+            local path="$1" file="$2" mime="$3" result
+            result=$(curl --silent --show-error --fail --location --proto '=https' --proto-redir '=https' --max-redirs 3 --connect-timeout 10 --max-time 25 --retry 2 --retry-max-time 60 --output "$file" --write-out '%{http_code} %{content_type} %{url_effective}' "${base}${path}")
+            printf '%s: %s\n' "$path" "$result"
+            [[ "$result" == "200 "* ]]
+            [[ "$result" == *"$mime"* ]]
+            [[ "$result" == *"${base}"* ]]
+            test -s "$file"
+          }
+          probe '' "$tmp/index" text/html
+          grep -Fq 'Quick Plates' "$tmp/index"
+          probe styles.css "$tmp/css" text/css
+          probe recipes.js "$tmp/recipes" javascript
+          probe kitchen.js "$tmp/kitchen" javascript
+          probe 'app.js?v=18' "$tmp/app" javascript
+          probe manifest.webmanifest "$tmp/manifest" json
+          probe sw.js "$tmp/sw" javascript
+          echo 'HTTP shell probe passed; browser execution not tested.'
