@@ -90,3 +90,64 @@ jobs:
           subprocess.run(["node", "backend-draft/local-auth-fixtures.mjs"],
                          cwd=sys.argv[1], env=env, check=True)
           PY
+
+  disposable-otp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - uses: supabase/setup-cli@v3.0.1
+        with:
+          version: 2.84.2
+      - name: Validate integration syntax
+        run: |
+          node --check backend-draft/local-otp-fixtures.mjs
+          node --check backend-draft/local-otp.integration.mjs
+      - name: Run disposable email ownership tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          work="$(mktemp -d)"
+          cd "$work"
+          trap 'supabase stop --no-backup >/dev/null 2>&1 || true; cd /; rm -rf -- "$work"' EXIT
+          supabase init
+          test -f supabase/config.toml
+          sed -i 's/^project_id = .*/project_id = "qp-otp-ci"/' supabase/config.toml
+          python3 - <<'PY'
+          import pathlib, re, tomllib
+          p = pathlib.Path("supabase/config.toml")
+          s = p.read_text()
+          s, n = re.subn(r'(?m)^enable_confirmations = false$', 'enable_confirmations = true', s, count=1)
+          assert n == 1
+          assert tomllib.loads(s)["auth"]["email"]["enable_confirmations"] is True
+          template = pathlib.Path('supabase/otp-confirmation.html')
+          template.write_text('{{ .Token }}\n')
+          s += '\n[auth.email.template.confirmation]\nsubject = "Local test confirmation"\ncontent_path = "./supabase/otp-confirmation.html"\n'
+          config = tomllib.loads(s)
+          assert config['inbucket']['enabled'] is True
+          assert config['inbucket']['port'] == 54324
+          p.write_text(s)
+          PY
+          supabase start > "$work/start.log" 2>&1
+          supabase status -o env > "$work/status.env"
+          python3 - "$root" <<'PY'
+          import os, pathlib, subprocess, sys
+          values = {}
+          for line in pathlib.Path("status.env").read_text().splitlines():
+              k, sep, v = line.partition("=")
+              if sep:
+                  values[k] = v.strip('"')
+          assert values["API_URL"] == "http://127.0.0.1:54321"
+          env = dict(os.environ, QP_DISPOSABLE_AUTH="yes",
+                     QP_LOCAL_ADMIN_KEY=values["SERVICE_ROLE_KEY"],
+                     QP_LOCAL_AUTH_KEY=values["ANON_KEY"])
+          subprocess.run(["node", "backend-draft/local-otp-fixtures.mjs"],
+                         cwd=sys.argv[1], env=env, check=True)
+          PY
