@@ -1,0 +1,53 @@
+name: Beta browser smoke
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/beta-browser-smoke.yml'
+permissions: {}
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - name: Install isolated browser tools
+        run: |
+          cd "$RUNNER_TEMP"
+          npm install --no-audit --no-fund --save-exact playwright@1.58.2
+          npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Check published home and recipe rendering
+        env:
+          ENGINE: ${{ matrix.browser }}
+        run: |
+          cd "$RUNNER_TEMP"
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { chromium, webkit, devices } from 'playwright';
+          const engine = process.env.ENGINE;
+          const browser = await ({chromium, webkit}[engine]).launch();
+          try {
+            const context = await browser.newContext({
+              ...devices[engine === 'webkit' ? 'iPhone 13' : 'Desktop Chrome'],
+              locale: 'en-GB'
+            });
+            const page = await context.newPage();
+            const errors = [];
+            page.on('pageerror', e => errors.push(e.message));
+            const response = await page.goto('https://df9cmwp9vt-dotcom.github.io/Grub-Club/', {waitUntil:'domcontentloaded', timeout:45000});
+            assert.equal(response.status(), 200);
+            await page.locator('#home-title').waitFor({state:'visible'});
+            assert.equal(await page.locator('.home-choice-grid button').count(), 4);
+            await page.locator('#results > *').first().waitFor({state:'visible', timeout:20000});
+            assert.ok(await page.locator('#resultCount').innerText());
+            await page.locator('.hero [data-open="101"]').click();
+            await page.locator('#sheet[open]').waitFor({state:'visible'});
+            assert.deepEqual(errors, []);
+            console.log(engine + ': home, recipe rendering and featured recipe dialog PASS');
+          } finally {
+            await browser.close();
+          }
+          JS
