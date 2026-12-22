@@ -132,6 +132,14 @@ jobs:
             const weeklyNames = await page.locator('#sheet .ingredient span').allTextContents();
             assert.deepEqual([...weeklyNames].sort(), [...allRows].sort());
             assert.equal(new Set(weeklyNames).size, weeklyNames.length);
+            // Independent fixture: two single servings of recipe 101.
+            const weeklyQuantities = await page.locator('#sheet .ingredient').evaluateAll(nodes =>
+              Object.fromEntries(nodes.map(n => [n.querySelector('span').textContent, n.querySelector('b').textContent])));
+            assert.deepEqual(weeklyQuantities, {
+              pasta: '180 g', tomatoes: '320 g', garlic: '2 cloves', basil: '10 g',
+              oil: 'check cupboard / as needed', salt: 'check cupboard / as needed'
+            });
+            console.log(engine + ': weekly numeric quantities and cupboard basics PASS');
             const weeklyMessage = await page.locator('#sheet [data-family-send]').getAttribute('data-family-send');
             assert.ok(weeklyMessage.includes('Next seven days'));
             await page.locator('#sheet [data-family="week"][data-all="0"]').click();
