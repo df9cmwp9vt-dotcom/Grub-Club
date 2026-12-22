@@ -64,6 +64,27 @@ jobs:
             await share.click();
             assert.equal(await page.evaluate(() => window.__qpTestShare?.text), message);
             console.log(engine + ': recipe family share payload and fallback links PASS (native share stubbed)');
+            // Exercise clipboard and prompt fallbacks without touching the host clipboard.
+            await page.evaluate(() => {
+              Object.defineProperty(navigator, 'clipboard', {configurable:true, value:{
+                writeText: async text => { window.__qpTestCopy = text; }
+              }});
+            });
+            await page.locator('#sheet [data-family-copy]').click();
+            assert.equal(await page.evaluate(() => window.__qpTestCopy), message);
+            await page.evaluate(() => {
+              Object.defineProperty(navigator, 'share', {configurable:true, value: async () => { throw new Error('test share failure'); }});
+              window.__qpTestCopy = null;
+            });
+            await share.click();
+            assert.equal(await page.evaluate(() => window.__qpTestCopy), message);
+            await page.evaluate(() => {
+              navigator.clipboard.writeText = async () => { throw new Error('test clipboard failure'); };
+              window.prompt = (title, text) => { window.__qpTestPrompt = {title,text}; return null; };
+            });
+            await page.locator('#sheet [data-family-copy]').click();
+            assert.equal(await page.evaluate(() => window.__qpTestPrompt?.text), message);
+            console.log(engine + ': family copy, failed-share and failed-clipboard fallback PASS (browser APIs stubbed)');
             assert.deepEqual(errors, []);
             console.log(engine + ': home, recipe rendering and featured recipe dialog PASS');
           } finally {
