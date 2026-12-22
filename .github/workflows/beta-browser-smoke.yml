@@ -160,6 +160,34 @@ jobs:
             assert.deepEqual(await page.locator('#sheet .ingredient').evaluateAll(nodes =>
               Object.fromEntries(nodes.map(n => [n.querySelector('span').textContent, n.querySelector('b').textContent]))), weeklyQuantities);
             console.log(engine + ': warm reload preserves pantry, shopping and weekly quantities PASS');
+            // Chromium instrumentation: prove offline navigation is served by the worker.
+            if (engine === 'chromium') {
+              await page.locator('#sheet [data-close]').click();
+              await page.waitForFunction(() => navigator.serviceWorker.controller?.state === 'activated', null, {timeout:30000});
+              await context.setOffline(true);
+              try {
+                const offline = await page.reload({waitUntil:'domcontentloaded', timeout:45000});
+                assert.equal(offline.status(), 200);
+                assert.equal(offline.fromServiceWorker(), true);
+                await page.locator('#home-title').waitFor({state:'visible'});
+                assert.equal(await page.locator('.home-choice-grid button').count(), 4);
+                await page.locator('#results > *').first().waitFor({state:'visible', timeout:20000});
+                await page.locator(nav + ' [data-nav="pantry"]').click();
+                assert.ok((await page.locator('#stock').innerText()).includes(owned));
+                await page.locator('#bag').click();
+                assert.deepEqual(await page.locator('#subpage .shoprow label span').evaluateAll(nodes => nodes.map(n => n.firstChild.textContent)), names);
+                assert.equal(await page.locator('#subpage [data-check]').first().isChecked(), true);
+                await page.locator(nav + ' [data-nav="plan"]').click();
+                assert.equal(await page.locator('#subpage .day [data-open="101"]').count(), 2);
+                await page.locator('#subpage [data-family="week"]').click();
+                await page.locator('#sheet [data-family="week"][data-all="1"]').click();
+                assert.deepEqual(await page.locator('#sheet .ingredient').evaluateAll(nodes =>
+                  Object.fromEntries(nodes.map(n => [n.querySelector('span').textContent, n.querySelector('b').textContent]))), weeklyQuantities);
+                console.log('chromium: controlled offline reload and saved kitchen state PASS');
+              } finally {
+                await context.setOffline(false);
+              }
+            }
             assert.deepEqual(errors, []);
             console.log(engine + ': home, recipe rendering and featured recipe dialog PASS');
           } finally {
