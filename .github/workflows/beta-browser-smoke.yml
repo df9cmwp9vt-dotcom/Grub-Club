@@ -46,6 +46,24 @@ jobs:
             assert.ok(await page.locator('#resultCount').innerText());
             await page.locator('.hero [data-open="101"]').click();
             await page.locator('#sheet[open]').waitFor({state:'visible'});
+            await page.locator('#sheet [data-family="recipe"]').click();
+            await page.locator('#sheet [data-family="recipe"][data-all="1"]').click();
+            const share = page.locator('#sheet [data-family-send]');
+            await share.waitFor({state:'visible'});
+            const message = await share.getAttribute('data-family-send');
+            assert.ok(message && message.length > 30);
+            const email = await page.locator('#sheet a[href^="mailto:"]').getAttribute('href');
+            const whatsapp = await page.locator('#sheet a[href^="https://wa.me/"]').getAttribute('href');
+            assert.equal(new URL(email).searchParams.get('body'), message);
+            assert.equal(new URL(whatsapp).searchParams.get('text'), message);
+            assert.equal(await page.locator('#sheet a[href="https://www.tesco.com/"]').count(), 1);
+            // Capture the application payload without sending anything externally.
+            await page.evaluate(() => {
+              Object.defineProperty(navigator, 'share', {configurable:true, value: async payload => { window.__qpTestShare = payload; }});
+            });
+            await share.click();
+            assert.equal(await page.evaluate(() => window.__qpTestShare?.text), message);
+            console.log(engine + ': recipe family share payload and fallback links PASS (native share stubbed)');
             assert.deepEqual(errors, []);
             console.log(engine + ': home, recipe rendering and featured recipe dialog PASS');
           } finally {
