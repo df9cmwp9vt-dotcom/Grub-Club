@@ -118,6 +118,25 @@ jobs:
             await page.locator('#sheet [data-family="shopping"][data-all="1"]').click();
             assert.deepEqual(await page.locator('#sheet .ingredient span').allTextContents(), names);
             console.log(engine + ': shopping checked-item exclusion and all-items selection PASS');
+            // Plan the same meal on two days using the actual planner UI.
+            await page.locator('#sheet [data-close]').click();
+            await page.locator(nav + ' [data-nav="plan"]').click();
+            for (const day of [0,1]) {
+              await page.locator('#subpage [data-choose-day]').nth(day).click();
+              await page.locator('#pickList [data-pick="101"]').click();
+              await page.locator('#sheet [data-put-day]').click();
+            }
+            assert.equal(await page.locator('#subpage .day [data-open="101"]').count(), 2);
+            await page.locator('#subpage [data-family="week"]').click();
+            await page.locator('#sheet [data-family="week"][data-all="1"]').click();
+            const weeklyNames = await page.locator('#sheet .ingredient span').allTextContents();
+            assert.deepEqual([...weeklyNames].sort(), [...allRows].sort());
+            assert.equal(new Set(weeklyNames).size, weeklyNames.length);
+            const weeklyMessage = await page.locator('#sheet [data-family-send]').getAttribute('data-family-send');
+            assert.ok(weeklyMessage.includes('Next seven days'));
+            await page.locator('#sheet [data-family="week"][data-all="0"]').click();
+            assert.deepEqual((await page.locator('#sheet .ingredient span').allTextContents()).sort(), allRows.filter(name => name !== owned).sort());
+            console.log(engine + ': weekly plan repeated-recipe deduplication and pantry exclusion PASS');
             assert.deepEqual(errors, []);
             console.log(engine + ': home, recipe rendering and featured recipe dialog PASS');
           } finally {
