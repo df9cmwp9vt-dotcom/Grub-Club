@@ -103,6 +103,21 @@ jobs:
             await page.locator('#sheet [data-family="recipe"][data-all="1"]').click();
             assert.deepEqual(await page.locator('#sheet .ingredient span').allTextContents(), allRows);
             console.log(engine + ': pantry-aware missing-only and all-ingredients selection PASS');
+            // Add missing recipe ingredients through the actual shopping UI.
+            await page.locator('#sheet [data-delivery-back]').click();
+            await page.locator('#sheet [data-shop-recipe]').click();
+            await page.locator('#sheet [data-close]').click();
+            await page.locator(engine === 'webkit' ? '#mobileNav [data-nav="shopping"]' : '#bag').click();
+            const boxes = page.locator('#subpage [data-check]');
+            assert.ok(await boxes.count() > 1);
+            const names = await page.locator('#subpage .shoprow label span').evaluateAll(nodes => nodes.map(n => n.firstChild.textContent));
+            await boxes.first().click();
+            assert.equal(await boxes.first().isChecked(), true);
+            await page.locator('#subpage [data-family="shopping"]').click();
+            assert.deepEqual(await page.locator('#sheet .ingredient span').allTextContents(), names.slice(1));
+            await page.locator('#sheet [data-family="shopping"][data-all="1"]').click();
+            assert.deepEqual(await page.locator('#sheet .ingredient span').allTextContents(), names);
+            console.log(engine + ': shopping checked-item exclusion and all-items selection PASS');
             assert.deepEqual(errors, []);
             console.log(engine + ': home, recipe rendering and featured recipe dialog PASS');
           } finally {
