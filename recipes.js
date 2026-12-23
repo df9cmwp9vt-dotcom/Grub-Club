@@ -287,7 +287,7 @@ const recipes = [
    "kidney beans": "200 g canned, drained",
    "tinned tomatoes": "200 g",
    "onion": "1 small",
-   "rice": "75 g"
+   "rice": "75 g dry"
   },
   "basics": [
    "oil",
@@ -613,7 +613,7 @@ const recipes = [
    "chickpeas": "200 g canned, drained",
    "tinned tomatoes": "200 g",
    "onion": "1 small",
-   "rice": "75 g",
+   "rice": "75 g dry",
    "curry powder": "1 tsp"
   },
   "basics": [
@@ -730,7 +730,7 @@ const recipes = [
    "vegan"
   ],
   "ings": {
-   "rice": "75 g",
+   "rice": "75 g dry",
    "beans": "200 g",
    "frozen vegetables": "100 g"
   },
@@ -1170,7 +1170,7 @@ const recipes = [
   "tags": [],
   "ings": {
    "chicken": "100 g boneless",
-   "rice": "75 g",
+   "rice": "75 g dry",
    "tinned tomatoes": "150 g"
   },
   "basics": [
@@ -2062,7 +2062,7 @@ const recipes = [
    "vegan"
   ],
   "ings": {
-   "rice": "75 g",
+   "rice": "75 g dry",
    "mushrooms": "100 g",
    "frozen peas": "80 g",
    "soy sauce": "1 tbsp"
@@ -2142,7 +2142,7 @@ const recipes = [
    "vegan"
   ],
   "ings": {
-   "rice": "75 g",
+   "rice": "75 g dry",
    "tinned tomatoes": "200 g",
    "onion": "half",
    "stock cube": "half"
@@ -2348,7 +2348,7 @@ const recipes = [
   ],
   "ings": {
    "tofu": "150 g firm",
-   "rice": "75 g",
+   "rice": "75 g dry",
    "soy sauce": "1 tbsp",
    "frozen vegetables": "80 g"
   },
@@ -3163,7 +3163,7 @@ const recipes = [
   "tags": [],
   "ings": {
    "beef mince": "120 g",
-   "rice": "75 g",
+   "rice": "75 g dry",
    "tinned tomatoes": "150 g",
    "onion": "half"
   },
@@ -5195,7 +5195,7 @@ const recipes = [
   "tags": [],
   "ings": {
     "chicken": "150 g",
-    "rice": "75 g",
+    "rice": "75 g dry",
     "yoghurt": "2 tbsp",
     "curry powder": "1 tsp",
     "garlic": "1 clove",
@@ -5228,7 +5228,7 @@ const recipes = [
   "ings": {
     "beef strips": "150 g",
     "broccoli": "120 g",
-    "rice": "75 g",
+    "rice": "75 g dry",
     "soy sauce": "1 tbsp",
     "garlic": "1 clove"
   },
@@ -5756,7 +5756,7 @@ const recipes = [
     "vegan"
   ],
   "ings": {
-    "rice": "75 g",
+    "rice": "75 g dry",
     "black beans": "120 g",
     "tinned tomatoes": "100 g",
     "smoked paprika": "1/2 tsp"
@@ -5848,7 +5848,7 @@ const recipes = [
   "tags": [],
   "ings": {
     "chicken": "150 g",
-    "rice": "75 g",
+    "rice": "75 g dry",
     "soy sauce": "1 tbsp",
     "brown sugar": "1 tsp",
     "fresh ginger": "1 tsp"
@@ -5878,7 +5878,7 @@ const recipes = [
   "tags": [],
   "ings": {
     "beef mince": "150 g",
-    "rice": "75 g",
+    "rice": "75 g dry",
     "gochujang": "1 tsp",
     "carrot": "1",
     "soy sauce": "1 tsp"
@@ -5913,7 +5913,7 @@ const recipes = [
     "tofu": "150 g",
     "coconut milk": "150 ml",
     "vegan red curry paste": "1 tbsp",
-    "rice": "75 g",
+    "rice": "75 g dry",
     "pepper": "1"
   },
   "basics": [
@@ -5973,7 +5973,7 @@ const recipes = [
     "vegan"
   ],
   "ings": {
-    "rice": "60 g",
+    "rice": "60 g dry",
     "green lentils": "60 g dry",
     "onion": "1",
     "ground cumin": "1/2 tsp"
@@ -6032,7 +6032,7 @@ const recipes = [
   "tags": [],
   "ings": {
     "sardines": "1 tin",
-    "rice": "75 g",
+    "rice": "75 g dry",
     "tinned tomatoes": "150 g",
     "smoked paprika": "1/2 tsp"
   },
@@ -6293,7 +6293,7 @@ const recipes = [
   "tags": [],
   "ings": {
     "salmon": "120 g",
-    "rice": "75 g",
+    "rice": "75 g dry",
     "edamame": "80 g",
     "soy sauce": "1 tbsp"
   },
@@ -6523,7 +6523,7 @@ const recipes = [
   "tags": [],
   "ings": {
     "pork mince": "150 g",
-    "rice": "60 g",
+    "rice": "60 g dry",
     "lettuce": "4 leaves",
     "soy sauce": "1 tbsp"
   },
@@ -6584,7 +6584,7 @@ const recipes = [
     "red lentils": "75 g",
     "carrot": "1",
     "curry powder": "1 tsp",
-    "rice": "60 g"
+    "rice": "60 g dry"
   },
   "basics": [
     "oil",
@@ -6912,7 +6912,7 @@ const recipes = [
     "vegetarian"
   ],
   "ings": {
-    "rice": "50 g",
+    "rice": "50 g dry",
     "milk": "250 ml",
     "banana": "1",
     "ground cinnamon": "1/4 tsp"
