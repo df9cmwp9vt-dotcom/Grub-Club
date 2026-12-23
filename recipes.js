@@ -61,7 +61,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Toast the bread until golden.",
+   "Use ready-cooked tinned beans (not dried beans); follow the tin instructions. Toast the bread until golden.",
    "Heat the beans in a saucepan, stirring until piping hot.",
    "Spoon beans over the toast and scatter grated cheese on top."
   ],
@@ -140,7 +140,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Scrub the potato, prick the skin several times and place on a microwave-safe plate.",
+   "Use ready-cooked tinned beans (not dried beans); follow the tin instructions. Scrub the potato, prick the skin several times and place on a microwave-safe plate.",
    "Microwave on high for around 5 minutes, turn over, then cook in shorter bursts until tender all the way through. Total time depends on potato size and microwave power.",
    "Heat beans separately until piping hot, following package instructions.",
    "Carefully open the potato and add beans and cheese."
@@ -736,7 +736,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Cook rice following packet directions.",
+   "Use ready-cooked tinned beans (not dried beans); follow the tin instructions. Cook rice following packet directions.",
    "Cook frozen vegetables thoroughly according to packet instructions.",
    "Heat baked beans in a saucepan until piping hot.",
    "Combine everything in a bowl and serve."
@@ -1564,7 +1564,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Warm baked beans until piping hot.",
+   "Use ready-cooked tinned beans (not dried beans); follow the tin instructions. Warm baked beans until piping hot.",
    "Scramble the egg in a separate pan until completely set.",
    "Add both to a wrap and roll it up."
   ],
@@ -3131,7 +3131,7 @@ const recipes = [
   },
   "basics": [],
   "steps": [
-   "Cook sausages in a pan according to the packaging until thoroughly cooked. Check the meat reaches 75°C at its centre for 30 seconds.",
+   "Use ready-cooked tinned beans (not dried beans); follow the tin instructions. Cook sausages in a pan according to the packaging until thoroughly cooked. Check the meat reaches 75°C at its centre for 30 seconds.",
    "Set aside, soften diced onion, then add beans and tomatoes.",
    "Slice cooked sausages and stir through; simmer until piping hot."
   ],
@@ -3698,7 +3698,7 @@ const recipes = [
   },
   "description": "A thick, warming soup with sweet carrot and gently toasted cumin.",
   "steps": [
-   "Rinse the lentils. Chop the onion and grate the carrot.",
+   "Use dried red lentils, weighed dry; follow the packet instructions for preparation and cooking. Rinse the lentils. Chop the onion and grate the carrot.",
    "Soften the onion in oil for 5 minutes. Stir in the carrot and cumin, then cook for another minute.",
    "Add the lentils and 350 ml vegetable stock per person, made to packet strength. Simmer for 18–20 minutes until soft. Loosen with water as needed."
   ],
@@ -5367,7 +5367,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Scrub and prick the sweet potato. Microwave on a safe plate in short bursts, turning until soft throughout.",
+    "Use ready-cooked tinned black beans, weighed after draining. Scrub and prick the sweet potato. Microwave on a safe plate in short bursts, turning until soft throughout.",
     "Heat drained beans and sweetcorn in a microwave-safe bowl until steaming.",
     "Split potato carefully and top with beans, corn and salsa."
   ],
@@ -5705,7 +5705,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Soften chopped onion and carrot in oil.",
+    "Use dried red lentils, weighed dry; follow the packet instructions for preparation and cooking. Soften chopped onion and carrot in oil.",
     "Add rinsed lentils, cumin and 400 ml water per serving; simmer until lentils are soft.",
     "Mash with a fork and season."
   ],
@@ -5767,7 +5767,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Cook rice as directed.",
+    "Use ready-cooked tinned black beans, weighed after draining. Cook rice as directed.",
     "Simmer drained beans, tomatoes and paprika for 8 minutes.",
     "Fold in rice and heat through."
   ],
@@ -6275,7 +6275,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Soften chopped onion in oil and add diced chicken.",
+    "Use dried red lentils, weighed dry; follow the packet instructions for preparation and cooking. Soften chopped onion in oil and add diced chicken.",
     "Add rinsed lentils, tomatoes and 250 ml water per serving.",
     "Simmer until lentils are soft and chicken reaches 75°C at the centre for 30 seconds, adding water as needed."
   ],
@@ -6335,7 +6335,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Fry diced pepper in oil.",
+    "Use ready-cooked tinned black beans, weighed after draining. Fry diced pepper in oil.",
     "Crumble tofu into the pan with turmeric and drained beans.",
     "Cook until piping hot throughout."
   ],
@@ -6363,7 +6363,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Brown mince thoroughly, breaking up lumps.",
+    "Use dried red lentils, weighed dry; follow the packet instructions for preparation and cooking. Brown mince thoroughly, breaking up lumps.",
     "Add rinsed lentils, tomatoes and 150 ml water per serving; simmer until lentils are tender and mince is cooked through to 75°C for 30 seconds.",
     "Cook pasta as directed and serve with sauce."
   ],
@@ -6419,7 +6419,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Heat beans in a pan until bubbling.",
+    "Use ready-cooked tinned beans (not dried beans); follow the tin instructions. Heat beans in a pan until bubbling.",
     "Crack eggs into wells, cover and cook until whites and yolks are set.",
     "Serve with toast."
   ],
@@ -6592,7 +6592,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Cook rice as directed.",
+    "Use dried red lentils, weighed dry; follow the packet instructions for preparation and cooking. Cook rice as directed.",
     "Simmer rinsed lentils, grated carrot and curry powder in 300 ml water per serving.",
     "Stir until lentils are soft and serve over rice."
   ],
@@ -7048,7 +7048,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Soften chopped onion in oil.",
+    "Use dried red lentils, weighed dry; follow the packet instructions for preparation and cooking. Soften chopped onion in oil.",
     "Add diced sweet potato, rinsed lentils, cumin and 450 ml water per serving.",
     "Simmer until soft and mash to desired texture."
   ],
