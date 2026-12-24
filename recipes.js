@@ -5642,7 +5642,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Drain tuna and beans.",
+    "Use ready-to-eat tinned tuna, weighed after draining. Drain the tinned beans too.",
     "Dice cucumber and finely slice onion.",
     "Toss with lemon juice and a little oil and serve."
   ],
@@ -6219,7 +6219,7 @@ const recipes = [
   ],
   "steps": [
     "Boil eggs 10 minutes, cool and peel.",
-    "Drain tuna and chop cucumber.",
+    "Use ready-to-eat tinned tuna, weighed after draining, and chop cucumber.",
     "Combine with quartered eggs and lemon juice."
   ],
   "dinner": false
