@@ -5026,7 +5026,7 @@ const recipes = [
    "Peel and dice the potatoes. Cover with cold water, bring to the boil and simmer for 12–15 minutes until a knife slips through. Drain, steam-dry briefly and mash with the milk and half the mustard. Cover to keep warm.",
    "While the potatoes cook, core and slice the apple into wedges. On a separate board slice the pork into 2 cm medallions. Wash your hands and clean the board and knife.",
    "Heat a little oil in a frying pan. Brown the pork on both cut sides, then lift to a plate. Add the apple and cook until golden at the edges.",
-   "Pour in the cider and scrape up the browned bits. Stir in the remaining mustard. Return the pork and its juices to the pan and simmer gently, turning once, until cooked through. Add a splash of water if the sauce thickens too soon.",
+   "Pour in the cider and scrape up the browned bits. Stir in the remaining mustard. Return the pork and its juices to the pan and simmer gently, turning once, until cooked through and the centre of the thickest medallion reaches 75°C for at least 30 seconds, checked with a clean food thermometer. Add a splash of water if the sauce thickens too soon.",
    "Spoon mash onto a warm plate, nestle the pork and apple alongside and spoon the glossy pan sauce over the top."
   ],
   "basics": [
