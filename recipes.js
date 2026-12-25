@@ -5461,7 +5461,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Boil eggs for 10 minutes, cool and peel.",
+    "Boil eggs for about 10 minutes, until both whites and yolks are firm; cool promptly, peel and refrigerate if not using immediately.",
     "Mash with yoghurt and curry powder.",
     "Slice cucumber and fill wraps with the egg mixture and cucumber."
   ],
@@ -6218,7 +6218,7 @@ const recipes = [
     "salt"
   ],
   "steps": [
-    "Boil eggs 10 minutes, cool and peel.",
+    "Boil eggs for about 10 minutes, until both whites and yolks are firm; cool promptly, peel and refrigerate if not using immediately.",
     "Use ready-to-eat tinned tuna, weighed after draining, and chop cucumber.",
     "Combine with quartered eggs and lemon juice."
   ],
