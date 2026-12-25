@@ -376,7 +376,7 @@ const recipes = [
    "Drain the tuna and sweetcorn.",
    "Mix with pasta and mayonnaise. Serve warm or cool promptly before refrigerating."
   ],
-  "note": "Contains fish and potentially egg. Keep leftovers refrigerated and eat promptly.",
+  "note": "Contains fish and potentially egg. Cool leftovers promptly, refrigerate within 2 hours and eat within 48 hours.",
   "video": {
    "youtubeId": "VHgxM2El9O0",
    "topic": "Tuna and sweetcorn pasta"
@@ -1715,7 +1715,7 @@ const recipes = [
   "steps": [
    "Cook pasta according to packet directions.",
    "Drain and cool promptly if serving cold.",
-   "Mix with drained tuna, sweetcorn and mayonnaise; refrigerate leftovers promptly."
+   "Mix with drained tuna, sweetcorn and mayonnaise; refrigerate leftovers within 2 hours and eat within 48 hours."
   ],
   "note": "Check packaging, allergens and food safety guidance. Prices are illustrative UK estimates, not live supermarket prices.",
   "video": {
