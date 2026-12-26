@@ -1,9 +1,11 @@
-name: Recipe and mixed rice regression
+name: Recipe and Family regression
 on:
   push:
     paths:
       - recipes.js
       - kitchen.js
+      - app.js
+      - tests/family-sharing.test.cjs
       - tests/mixed-rice.test.cjs
       - .github/workflows/mixed-rice-tests.yml
   workflow_dispatch:
@@ -20,4 +22,4 @@ jobs:
       - name: Run dependency-free regression tests
         run: |
           node --version
-          node --test tests/mixed-rice.test.cjs
+          node --test tests/mixed-rice.test.cjs tests/family-sharing.test.cjs
