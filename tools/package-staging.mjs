@@ -7,7 +7,7 @@ import { generate } from './generate-recipe-pages.mjs';
 const root = process.cwd();
 const [base, imageManifest] = process.argv.slice(2);
 if (!base || !imageManifest) throw Error('Usage: node tools/package-staging.mjs HTTPS_BASE/ REVIEWED_IMAGE_MANIFEST.json');
-const shell = ['index.html','guide.html','styles.css','fonts/dosis-latin.woff2','app.js','recipes.js','kitchen.js','icon.svg','manifest.webmanifest','app-192.png','app-512.png','quick-plates-share.png'];
+const shell = ['index.html','guide.html','styles.css','fonts/dosis-latin.woff2','app.js','recipes.js','kitchen.js','sw.js','icon.svg','manifest.webmanifest','app-192.png','app-512.png','quick-plates-share.png'];
 const images = JSON.parse(readFileSync(imageManifest,'utf8'));
 if (!Array.isArray(images) || images.some(p=>typeof p!=='string'||!/^images\/[a-zA-Z0-9_-]+\.(?:png|jpe?g|webp|avif)$/i.test(p))) throw Error('Manifest must list reviewed local image paths only');
 const files = [...new Set([...shell,...images])];
